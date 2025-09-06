@@ -1,0 +1,4002 @@
+[
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "DSO up to 53 days; top 4 customers disputing invoices over short shipments",
+    "context": {
+      "product": "protein bar",
+      "segment": "urban professionals",
+      "channel": "Modern Trade",
+      "region": "West zone",
+      "timeframe": "Q2 FY24",
+      "scenario": "protein bar for urban professionals via Modern Trade in West zone (Q2 FY24)"
+    },
+    "lens": "Finance",
+    "industry": "General",
+    "group": "working_capital",
+    "_original_reason": "DSO trending up; collections slow"
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Spillage rate rose to 7% at DC-HYD after changeover; capper jams every 7 minutes",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "seniors",
+      "channel": "Modern Trade",
+      "region": "Tier-1 cities",
+      "timeframe": "Q1 FY24",
+      "scenario": "yogurt cup 100g for seniors via Modern Trade in Tier-1 cities (Q1 FY24)"
+    },
+    "lens": "Value Chain",
+    "industry": "Retail",
+    "group": "operations",
+    "_original_reason": "Store often out of stock"
+  },
+  {
+    "broad_problem": "Revive declining product line",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 24% among SMBs",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "SMBs",
+      "channel": "Marketplace",
+      "region": "Hyderabad",
+      "timeframe": "Q4 FY24",
+      "scenario": "sparkling drink 500ml for SMBs via Marketplace in Hyderabad (Q4 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "FMCG",
+    "group": "product",
+    "_original_reason": "Taste has gotten worse"
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Hub saturation triggers post-cutoff dispatch; 18% orders delivered next-day instead of same-day",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "delivery-only customers",
+      "channel": "Modern Trade",
+      "region": "North zone",
+      "timeframe": "Q4 FY25",
+      "scenario": "credit card Platinum for delivery-only customers via Modern Trade in North zone (Q4 FY25)"
+    },
+    "lens": "Value Chain",
+    "industry": "Food Delivery",
+    "group": "last-mile",
+    "_original_reason": "Delivery often late"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Our shelf price 8% higher than Brand C in East zone due to freight surcharge",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "young families",
+      "channel": "Call center",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q1 FY25",
+      "scenario": "premium shampoo 200ml for young families via Call center in Tier-2/3 towns (Q1 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "General",
+    "group": "price",
+    "_original_reason": "Competitor undercutting price"
+  },
+  {
+    "broad_problem": "Increase online conversion",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 2% of sessions",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "students",
+      "channel": "Modern Trade",
+      "region": "Delhi-NCR",
+      "timeframe": "Q1 FY25",
+      "scenario": "yogurt cup 100g for students via Modern Trade in Delhi-NCR (Q1 FY25)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "E-commerce",
+    "group": "tech",
+    "_original_reason": "Checkout keeps failing"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Spillage rate rose to 5% at Plant-1 after changeover; capper jams every 8 minutes",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "students",
+      "channel": "Call center",
+      "region": "Bengaluru",
+      "timeframe": "Q2 FY26",
+      "scenario": "frozen pizza for students via Call center in Bengaluru (Q2 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "Beverages",
+    "group": "operations",
+    "_original_reason": "Increase in spillage during bottling"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Distributor coverage only 54% of target stores in West zone; weak end-cap presence",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "delivery-only customers",
+      "channel": "App",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q2 FY24",
+      "scenario": "smartphone model X for delivery-only customers via App in Tier-2/3 towns (Q2 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "Retail",
+    "group": "place",
+    "_original_reason": "Competitor captured end-cap displays in key stores"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "IVR has 8 steps in Hindi-dominant circles; 46% hang-ups before agent",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "enterprise clients",
+      "channel": "Call center",
+      "region": "North zone",
+      "timeframe": "Q3 FY25",
+      "scenario": "two-wheeler model Z for enterprise clients via Call center in North zone (Q3 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Telecom",
+    "group": "support",
+    "_original_reason": "IVR menu takes too long before agent connect"
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Hub saturation triggers post-cutoff dispatch; 33% orders delivered next-day instead of same-day",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "enterprise clients",
+      "channel": "General Trade",
+      "region": "Bengaluru",
+      "timeframe": "Q2 FY26",
+      "scenario": "credit card Platinum for enterprise clients via General Trade in Bengaluru (Q2 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "Logistics",
+    "group": "distribution",
+    "_original_reason": "Air freight used instead of surface due to planning errors"
+  },
+  {
+    "broad_problem": "Increase online conversion",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 6% of sessions",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "young families",
+      "channel": "Retail stores",
+      "region": "coastal states",
+      "timeframe": "Q3 FY26",
+      "scenario": "smartphone model X for young families via Retail stores in coastal states (Q3 FY26)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "E-commerce",
+    "group": "tech",
+    "_original_reason": "Checkout page load time above 5 seconds on mobile"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "DSO up to 65 days; top 9 customers disputing invoices over quality dispute",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "enterprise clients",
+      "channel": "Call center",
+      "region": "Tier-1 cities",
+      "timeframe": "Q2 FY24",
+      "scenario": "smartphone model X for enterprise clients via Call center in Tier-1 cities (Q2 FY24)"
+    },
+    "lens": "Finance",
+    "industry": "Retail",
+    "group": "working_capital",
+    "_original_reason": "High inventory of slow-moving SKUs"
+  },
+  {
+    "broad_problem": "Reduce churn / increase retention",
+    "specific_reason": "Agent first response time 49 mins during peak; FCR below 49%",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "young families",
+      "channel": "Call center",
+      "region": "South zone",
+      "timeframe": "Q4 FY25",
+      "scenario": "ready-to-eat meal for young families via Call center in South zone (Q4 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "OTT",
+    "group": "marketing",
+    "_original_reason": "In-app notifications too frequent causing opt-outs"
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Spillage rate rose to 10% at DC-HYD after changeover; capper jams every 6 minutes",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "young families",
+      "channel": "Marketplace",
+      "region": "Mumbai MMR",
+      "timeframe": "Q3 FY26",
+      "scenario": "credit card Platinum for young families via Marketplace in Mumbai MMR (Q3 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "Logistics",
+    "group": "operations",
+    "_original_reason": "Hub saturation leading to late dispatch"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Distributor coverage only 33% of target stores in Tier-2/3 towns; weak end-cap presence",
+    "context": {
+      "product": "savings account",
+      "segment": "young families",
+      "channel": "D2C website",
+      "region": "Mumbai MMR",
+      "timeframe": "Q4 FY24",
+      "scenario": "savings account for young families via D2C website in Mumbai MMR (Q4 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "FMCG",
+    "group": "place",
+    "_original_reason": "Shelf share lost to private label"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 6.% benchmark on YouTube",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "enterprise clients",
+      "channel": "D2C website",
+      "region": "Hyderabad",
+      "timeframe": "Q4 FY26",
+      "scenario": "premium shampoo 200ml for enterprise clients via D2C website in Hyderabad (Q4 FY26)"
+    },
+    "lens": "4Ps",
+    "industry": "FMCG",
+    "group": "promotion",
+    "_original_reason": "Sampling reach low in coastal states"
+  },
+  {
+    "broad_problem": "Improve brand health",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 33% among urban professionals",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "seniors",
+      "channel": "App",
+      "region": "Mumbai MMR",
+      "timeframe": "Q1 FY26",
+      "scenario": "yogurt cup 100g for seniors via App in Mumbai MMR (Q1 FY26)"
+    },
+    "lens": "4Ps",
+    "industry": "FMCG",
+    "group": "product",
+    "_original_reason": "Packaging looks cheaper vs last year"
+  },
+  {
+    "broad_problem": "Revive declining product line",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 19% among seniors",
+    "context": {
+      "product": "protein bar",
+      "segment": "SMBs",
+      "channel": "App",
+      "region": "Hyderabad",
+      "timeframe": "Q3 FY24",
+      "scenario": "protein bar for SMBs via App in Hyderabad (Q3 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "FMCG",
+    "group": "product",
+    "_original_reason": "Taste inconsistency across batches"
+  },
+  {
+    "broad_problem": "Arrest market share loss",
+    "specific_reason": "Our shelf price 8% higher than Brand C in Hyderabad due to freight surcharge",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "seniors",
+      "channel": "Modern Trade",
+      "region": "West zone",
+      "timeframe": "Q2 FY26",
+      "scenario": "premium shampoo 200ml for seniors via Modern Trade in West zone (Q2 FY26)"
+    },
+    "lens": "Pricing",
+    "industry": "FMCG",
+    "group": "price",
+    "_original_reason": "Competitor undercutting price in north zone"
+  },
+  {
+    "broad_problem": "Improve marketing ROI",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 5.% benchmark on YouTube",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "SMBs",
+      "channel": "Marketplace",
+      "region": "North zone",
+      "timeframe": "Q3 FY24",
+      "scenario": "frozen pizza for SMBs via Marketplace in North zone (Q3 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "FMCG",
+    "group": "promotion",
+    "_original_reason": "Influencer fatigue reducing reach"
+  },
+  {
+    "broad_problem": "Reduce stockouts",
+    "specific_reason": "Spillage rate rose to 7% at DC-HYD after changeover; capper jams every 3 minutes",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "urban professionals",
+      "channel": "Call center",
+      "region": "West zone",
+      "timeframe": "Q2 FY24",
+      "scenario": "sparkling drink 500ml for urban professionals via Call center in West zone (Q2 FY24)"
+    },
+    "lens": "Value Chain",
+    "industry": "Retail",
+    "group": "operations",
+    "_original_reason": "Festive packs not replenished daily"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "DSO up to 87 days; top 10 customers disputing invoices over discount eligibility",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "enterprise clients",
+      "channel": "Retail stores",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q2 FY24",
+      "scenario": "ready-to-eat meal for enterprise clients via Retail stores in Tier-2/3 towns (Q2 FY24)"
+    },
+    "lens": "Finance",
+    "industry": "Retail",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory in slow-moving SKUs"
+  },
+  {
+    "broad_problem": "Increase online conversion",
+    "specific_reason": "Canonical tags missing on 209 PDPs post-migration; rank dropped for top 17 keywords",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "SMBs",
+      "channel": "Field sales",
+      "region": "South zone",
+      "timeframe": "Q2 FY26",
+      "scenario": "credit card Platinum for SMBs via Field sales in South zone (Q2 FY26)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "E-commerce",
+    "group": "seo",
+    "_original_reason": "Search relevance below competitor"
+  },
+  {
+    "broad_problem": "Increase online conversion",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 3% of sessions",
+    "context": {
+      "product": "protein bar",
+      "segment": "enterprise clients",
+      "channel": "Call center",
+      "region": "Delhi-NCR",
+      "timeframe": "Q4 FY24",
+      "scenario": "protein bar for enterprise clients via Call center in Delhi-NCR (Q4 FY24)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "E-commerce",
+    "group": "tech",
+    "_original_reason": "Checkout crash rate high on iOS"
+  },
+  {
+    "broad_problem": "Reduce app/website failures",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 3% of sessions",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "urban professionals",
+      "channel": "Call center",
+      "region": "Tier-1 cities",
+      "timeframe": "Q2 FY26",
+      "scenario": "smartphone model X for urban professionals via Call center in Tier-1 cities (Q2 FY26)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "E-commerce",
+    "group": "tech",
+    "_original_reason": "Third-party script blocking main thread"
+  },
+  {
+    "broad_problem": "Scale digital channels",
+    "specific_reason": "Canonical tags missing on 219 PDPs post-migration; rank dropped for top 7 keywords",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "urban professionals",
+      "channel": "Modern Trade",
+      "region": "South zone",
+      "timeframe": "Q1 FY24",
+      "scenario": "sparkling drink 500ml for urban professionals via Modern Trade in South zone (Q1 FY24)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "E-commerce",
+    "group": "seo",
+    "_original_reason": "SEO rank drop after site migration"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "Return flow needs OTP twice; drop-off 47% at step-2 on App",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "young families",
+      "channel": "App",
+      "region": "Hyderabad",
+      "timeframe": "Q4 FY24",
+      "scenario": "frozen pizza for young families via App in Hyderabad (Q4 FY24)"
+    },
+    "lens": "Customer Experience",
+    "industry": "E-commerce",
+    "group": "returns",
+    "_original_reason": "Return flow confusing; high drop-offs"
+  },
+  {
+    "broad_problem": "Improve price realization",
+    "specific_reason": "Our shelf price 11% higher than Brand A in Tier-2/3 towns due to freight surcharge",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "enterprise clients",
+      "channel": "Retail stores",
+      "region": "South zone",
+      "timeframe": "Q4 FY25",
+      "scenario": "premium shampoo 200ml for enterprise clients via Retail stores in South zone (Q4 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "E-commerce",
+    "group": "price",
+    "_original_reason": "Overuse of coupons trains users to wait"
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Spillage rate rose to 4% at Plant-1 after changeover; capper jams every 3 minutes",
+    "context": {
+      "product": "protein bar",
+      "segment": "seniors",
+      "channel": "Call center",
+      "region": "coastal states",
+      "timeframe": "Q4 FY25",
+      "scenario": "protein bar for seniors via Call center in coastal states (Q4 FY25)"
+    },
+    "lens": "Value Chain",
+    "industry": "Logistics",
+    "group": "operations",
+    "_original_reason": "Hub saturation causing late dispatch"
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Hub saturation triggers post-cutoff dispatch; 16% orders delivered next-day instead of same-day",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "enterprise clients",
+      "channel": "Call center",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q2 FY24",
+      "scenario": "monthly OTT plan for enterprise clients via Call center in Tier-2/3 towns (Q2 FY24)"
+    },
+    "lens": "Value Chain",
+    "industry": "Logistics",
+    "group": "distribution",
+    "_original_reason": "Under-utilized line-haul capacity"
+  },
+  {
+    "broad_problem": "Reduce stockouts",
+    "specific_reason": "Spillage rate rose to 11% at Plant-2 after changeover; capper jams every 3 minutes",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "seniors",
+      "channel": "D2C website",
+      "region": "coastal states",
+      "timeframe": "Q2 FY25",
+      "scenario": "frozen pizza for seniors via D2C website in coastal states (Q2 FY25)"
+    },
+    "lens": "Value Chain",
+    "industry": "Retail",
+    "group": "operations",
+    "_original_reason": "Mis-forecast leading to DC shortages in coastal states"
+  },
+  {
+    "broad_problem": "Improve service quality",
+    "specific_reason": "Spillage rate rose to 7% at Plant-2 after changeover; capper jams every 6 minutes",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "delivery-only customers",
+      "channel": "General Trade",
+      "region": "Tier-1 cities",
+      "timeframe": "Q1 FY24",
+      "scenario": "two-wheeler model Z for delivery-only customers via General Trade in Tier-1 cities (Q1 FY24)"
+    },
+    "lens": "Value Chain",
+    "industry": "Logistics",
+    "group": "operations",
+    "_original_reason": "High damage rate in fragile items"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "IVR has 8 steps in Tamil-dominant circles; 25% hang-ups before agent",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "seniors",
+      "channel": "Marketplace",
+      "region": "coastal states",
+      "timeframe": "Q1 FY24",
+      "scenario": "two-wheeler model Z for seniors via Marketplace in coastal states (Q1 FY24)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Banking",
+    "group": "support",
+    "_original_reason": "IVR too long before agent connect"
+  },
+  {
+    "broad_problem": "Reduce churn / increase retention",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 6% of sessions",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "students",
+      "channel": "Retail stores",
+      "region": "West zone",
+      "timeframe": "Q4 FY26",
+      "scenario": "monthly OTT plan for students via Retail stores in West zone (Q4 FY26)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Banking",
+    "group": "tech",
+    "_original_reason": "App login failures after update"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "DSO up to 58 days; top 3 customers disputing invoices over short shipments",
+    "context": {
+      "product": "protein bar",
+      "segment": "enterprise clients",
+      "channel": "Retail stores",
+      "region": "North zone",
+      "timeframe": "Q2 FY25",
+      "scenario": "protein bar for enterprise clients via Retail stores in North zone (Q2 FY25)"
+    },
+    "lens": "Finance",
+    "industry": "Banking",
+    "group": "working_capital",
+    "_original_reason": "DSO trending up; collections slow"
+  },
+  {
+    "broad_problem": "Improve price realization",
+    "specific_reason": "Our shelf price 10% higher than Brand A in Mumbai MMR due to freight surcharge",
+    "context": {
+      "product": "savings account",
+      "segment": "urban professionals",
+      "channel": "Modern Trade",
+      "region": "Bengaluru",
+      "timeframe": "Q4 FY26",
+      "scenario": "savings account for urban professionals via Modern Trade in Bengaluru (Q4 FY26)"
+    },
+    "lens": "Pricing",
+    "industry": "Banking",
+    "group": "price",
+    "_original_reason": "Fee waivers too liberal for retention"
+  },
+  {
+    "broad_problem": "Reduce churn / increase retention",
+    "specific_reason": "Spillage rate rose to 7% at DC-KNH after changeover; capper jams every 3 minutes",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "delivery-only customers",
+      "channel": "D2C website",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q1 FY26",
+      "scenario": "ready-to-eat meal for delivery-only customers via D2C website in Tier-2/3 towns (Q1 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "Telecom",
+    "group": "operations",
+    "_original_reason": "Call drop hotspots in coastal states"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Hyderabad and callbacks exceed 24h",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "young families",
+      "channel": "Modern Trade",
+      "region": "Bengaluru",
+      "timeframe": "Q1 FY25",
+      "scenario": "yogurt cup 100g for young families via Modern Trade in Bengaluru (Q1 FY25)"
+    },
+    "lens": "Growth",
+    "industry": "Telecom",
+    "group": "sales",
+    "_original_reason": "Weak upsell of higher-ARPU packs"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "IVR has 8 steps in Kannada-dominant circles; 35% hang-ups before agent",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "SMBs",
+      "channel": "Call center",
+      "region": "West zone",
+      "timeframe": "Q2 FY26",
+      "scenario": "yogurt cup 100g for SMBs via Call center in West zone (Q2 FY26)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Telecom",
+    "group": "support",
+    "_original_reason": "Complaint TAT high in rural areas"
+  },
+  {
+    "broad_problem": "Restore margins",
+    "specific_reason": "Air freight used on 20% lanes to prevent stockouts; cost +10% vs plan",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "students",
+      "channel": "Field sales",
+      "region": "North zone",
+      "timeframe": "Q3 FY25",
+      "scenario": "smartphone model X for students via Field sales in North zone (Q3 FY25)"
+    },
+    "lens": "Profitability",
+    "industry": "Airlines",
+    "group": "costs",
+    "_original_reason": "Fuel cost exposure not hedged"
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Spillage rate rose to 8% at Plant-2 after changeover; capper jams every 5 minutes",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "seniors",
+      "channel": "General Trade",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q2 FY26",
+      "scenario": "sparkling drink 500ml for seniors via General Trade in Tier-2/3 towns (Q2 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "Airlines",
+    "group": "operations",
+    "_original_reason": "Turnaround times too long at hub"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Repeat purchase rate down 27% among enterprise clients after price change",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "young families",
+      "channel": "Call center",
+      "region": "West zone",
+      "timeframe": "Q2 FY25",
+      "scenario": "ready-to-eat meal for young families via Call center in West zone (Q2 FY25)"
+    },
+    "lens": "Growth",
+    "industry": "Airlines",
+    "group": "revenue",
+    "_original_reason": "Ancillary revenue per pax below target"
+  },
+  {
+    "broad_problem": "Improve service quality",
+    "specific_reason": "IVR has 8 steps in Hindi-dominant circles; 55% hang-ups before agent",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "SMBs",
+      "channel": "Modern Trade",
+      "region": "Hyderabad",
+      "timeframe": "Q3 FY26",
+      "scenario": "credit card Platinum for SMBs via Modern Trade in Hyderabad (Q3 FY26)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Hospitality",
+    "group": "service",
+    "_original_reason": "Breakfast quality poor in reviews"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in West zone and callbacks exceed 24h",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "students",
+      "channel": "General Trade",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q2 FY25",
+      "scenario": "premium shampoo 200ml for students via General Trade in Tier-2/3 towns (Q2 FY25)"
+    },
+    "lens": "Growth",
+    "industry": "Pharma",
+    "group": "sales",
+    "_original_reason": "Doctor coverage low in Tier-2/3"
+  },
+  {
+    "broad_problem": "Ensure regulatory compliance",
+    "specific_reason": "Localized execution gap in Delhi-NCR; process adherence below 68%",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "young families",
+      "channel": "Call center",
+      "region": "South zone",
+      "timeframe": "Q3 FY26",
+      "scenario": "yogurt cup 100g for young families via Call center in South zone (Q3 FY26)"
+    },
+    "lens": "PESTEL",
+    "industry": "Pharma",
+    "group": "regulatory",
+    "_original_reason": "Submission delays for dossiers"
+  },
+  {
+    "broad_problem": "Improve service quality",
+    "specific_reason": "Spillage rate rose to 9% at Plant-2 after changeover; capper jams every 8 minutes",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "urban professionals",
+      "channel": "Field sales",
+      "region": "West zone",
+      "timeframe": "Q1 FY24",
+      "scenario": "sparkling drink 500ml for urban professionals via Field sales in West zone (Q1 FY24)"
+    },
+    "lens": "Value Chain",
+    "industry": "Healthcare Providers",
+    "group": "operations",
+    "_original_reason": "MRI diagnostic TAT misses"
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Spillage rate rose to 4% at Plant-1 after changeover; capper jams every 3 minutes",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "young families",
+      "channel": "Retail stores",
+      "region": "Mumbai MMR",
+      "timeframe": "Q4 FY26",
+      "scenario": "credit card Platinum for young families via Retail stores in Mumbai MMR (Q4 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "Power/Utilities",
+    "group": "operations",
+    "_original_reason": "AT&C losses high in north zone"
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Spillage rate rose to 6% at Plant-1 after changeover; capper jams every 5 minutes",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "SMBs",
+      "channel": "Modern Trade",
+      "region": "East zone",
+      "timeframe": "Q2 FY25",
+      "scenario": "premium shampoo 200ml for SMBs via Modern Trade in East zone (Q2 FY25)"
+    },
+    "lens": "Value Chain",
+    "industry": "Power/Utilities",
+    "group": "operations",
+    "_original_reason": "Grid outages breaching SLAs"
+  },
+  {
+    "broad_problem": "Post-merger integration",
+    "specific_reason": "Localized execution gap in South zone; process adherence below 81%",
+    "context": {
+      "product": "savings account",
+      "segment": "delivery-only customers",
+      "channel": "Modern Trade",
+      "region": "East zone",
+      "timeframe": "Q2 FY26",
+      "scenario": "savings account for delivery-only customers via Modern Trade in East zone (Q2 FY26)"
+    },
+    "lens": "M&A / DD",
+    "industry": "General",
+    "group": "inorganic",
+    "_original_reason": "IT integration complexity underestimated"
+  },
+  {
+    "broad_problem": "Enter new markets",
+    "specific_reason": "Localized execution gap in North zone; process adherence below 85%",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "students",
+      "channel": "Field sales",
+      "region": "Bengaluru",
+      "timeframe": "Q2 FY24",
+      "scenario": "ready-to-eat meal for students via Field sales in Bengaluru (Q2 FY24)"
+    },
+    "lens": "Market Entry",
+    "industry": "General",
+    "group": "entry",
+    "_original_reason": "Regulatory approvals unclear"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 35% among enterprise clients",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "seniors",
+      "channel": "Modern Trade",
+      "region": "North zone",
+      "timeframe": "Q3 FY25",
+      "scenario": "premium shampoo 200ml for seniors via Modern Trade in North zone (Q3 FY25)"
+    },
+    "lens": "4Ps",
+    "industry": "FMCG",
+    "group": "product",
+    "_original_reason": "Portion size feels smaller"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Promo creatives not localized; CTR 2.% vs 4.% benchmark on Instagram",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "students",
+      "channel": "D2C website",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q4 FY24",
+      "scenario": "smartphone model X for students via D2C website in Tier-2/3 towns (Q4 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "Retail",
+    "group": "promotion",
+    "_original_reason": "Promotion not visible in-store"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "Hub saturation triggers post-cutoff dispatch; 31% orders delivered next-day instead of same-day",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "students",
+      "channel": "App",
+      "region": "South zone",
+      "timeframe": "Q2 FY24",
+      "scenario": "two-wheeler model Z for students via App in South zone (Q2 FY24)"
+    },
+    "lens": "Value Chain",
+    "industry": "Food Delivery",
+    "group": "last-mile",
+    "_original_reason": "Delivery often late"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "IVR has 8 steps in Tamil-dominant circles; 45% hang-ups before agent",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "seniors",
+      "channel": "Call center",
+      "region": "West zone",
+      "timeframe": "Q1 FY25",
+      "scenario": "smartphone model X for seniors via Call center in West zone (Q1 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Retail",
+    "group": "support",
+    "_original_reason": "Staff was rude in store"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Spillage rate rose to 6% at DC-HYD after changeover; capper jams every 5 minutes",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "seniors",
+      "channel": "Call center",
+      "region": "Tier-1 cities",
+      "timeframe": "Q1 FY25",
+      "scenario": "frozen pizza for seniors via Call center in Tier-1 cities (Q1 FY25)"
+    },
+    "lens": "Value Chain",
+    "industry": "General",
+    "group": "operations",
+    "_original_reason": "Raw-material prices up due to supply constraints"
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Repeat purchase rate down 29% among SMBs after price change",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "urban professionals",
+      "channel": "Field sales",
+      "region": "East zone",
+      "timeframe": "Q3 FY25",
+      "scenario": "sparkling drink 500ml for urban professionals via Field sales in East zone (Q3 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "E-commerce",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among urban professionals"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Promo creatives not localized; CTR 2.% vs 3.% benchmark on Search",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "seniors",
+      "channel": "Marketplace",
+      "region": "West zone",
+      "timeframe": "Q1 FY26",
+      "scenario": "ready-to-eat meal for seniors via Marketplace in West zone (Q1 FY26)"
+    },
+    "lens": "Profitability",
+    "industry": "Telecom",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Air freight used on 40% lanes to prevent stockouts; cost +18% vs plan",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "enterprise clients",
+      "channel": "Marketplace",
+      "region": "East zone",
+      "timeframe": "Q4 FY24",
+      "scenario": "frozen pizza for enterprise clients via Marketplace in East zone (Q4 FY24)"
+    },
+    "lens": "Growth",
+    "industry": "Logistics",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Distributor coverage only 56% of target stores in East zone; weak end-cap presence",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "students",
+      "channel": "General Trade",
+      "region": "West zone",
+      "timeframe": "Q3 FY26",
+      "scenario": "yogurt cup 100g for students via General Trade in West zone (Q3 FY26)"
+    },
+    "lens": "4Ps",
+    "industry": "Retail",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in Tier-1 cities"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Distributor coverage only 56% of target stores in Hyderabad; weak end-cap presence",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "enterprise clients",
+      "channel": "App",
+      "region": "Mumbai MMR",
+      "timeframe": "Q2 FY24",
+      "scenario": "monthly OTT plan for enterprise clients via App in Mumbai MMR (Q2 FY24)"
+    },
+    "lens": "Profitability",
+    "industry": "Pharma",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in metro cores"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Spillage rate rose to 12% at Plant-1 after changeover; capper jams every 5 minutes",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "enterprise clients",
+      "channel": "D2C website",
+      "region": "Bengaluru",
+      "timeframe": "Q3 FY25",
+      "scenario": "monthly OTT plan for enterprise clients via D2C website in Bengaluru (Q3 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "Logistics",
+    "group": "operations",
+    "_original_reason": "Pick/pack overtime surging on weekends"
+  },
+  {
+    "broad_problem": "Improve ROIC",
+    "specific_reason": "Repeat purchase rate down 24% among seniors after price change",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "young families",
+      "channel": "Field sales",
+      "region": "Bengaluru",
+      "timeframe": "Q3 FY25",
+      "scenario": "credit card Platinum for young families via Field sales in Bengaluru (Q3 FY25)"
+    },
+    "lens": "Finance",
+    "industry": "Food Delivery",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among urban professionals"
+  },
+  {
+    "broad_problem": "Increase cross-sell/upsell",
+    "specific_reason": "Spillage rate rose to 12% at DC-HYD after changeover; capper jams every 5 minutes",
+    "context": {
+      "product": "protein bar",
+      "segment": "young families",
+      "channel": "Retail stores",
+      "region": "North zone",
+      "timeframe": "Q1 FY25",
+      "scenario": "protein bar for young families via Retail stores in North zone (Q1 FY25)"
+    },
+    "lens": "Growth",
+    "industry": "FMCG",
+    "group": "operations",
+    "_original_reason": "Pick/pack overtime surging on weekends"
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 35% among young families",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "delivery-only customers",
+      "channel": "Marketplace",
+      "region": "Hyderabad",
+      "timeframe": "Q3 FY24",
+      "scenario": "ready-to-eat meal for delivery-only customers via Marketplace in Hyderabad (Q3 FY24)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Food Delivery",
+    "group": "product",
+    "_original_reason": "Variant rationalization needed; too many SKUs"
+  },
+  {
+    "broad_problem": "Arrest market share loss",
+    "specific_reason": "Distributor coverage only 34% of target stores in Delhi-NCR; weak end-cap presence",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "urban professionals",
+      "channel": "Modern Trade",
+      "region": "South zone",
+      "timeframe": "Q4 FY26",
+      "scenario": "premium shampoo 200ml for urban professionals via Modern Trade in South zone (Q4 FY26)"
+    },
+    "lens": "Pricing",
+    "industry": "Pharma",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in metro cores"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "DSO up to 60 days; top 5 customers disputing invoices over short shipments",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "enterprise clients",
+      "channel": "Marketplace",
+      "region": "coastal states",
+      "timeframe": "Q4 FY25",
+      "scenario": "monthly OTT plan for enterprise clients via Marketplace in coastal states (Q4 FY25)"
+    },
+    "lens": "Finance",
+    "industry": "Retail",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Improve brand health",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Mumbai MMR and callbacks exceed 24h",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "delivery-only customers",
+      "channel": "Field sales",
+      "region": "South zone",
+      "timeframe": "Q2 FY26",
+      "scenario": "ready-to-eat meal for delivery-only customers via Field sales in South zone (Q2 FY26)"
+    },
+    "lens": "4Ps",
+    "industry": "Retail",
+    "group": "sales",
+    "_original_reason": "Low conversion in north zone"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Distributor coverage only 59% of target stores in Hyderabad; weak end-cap presence",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "urban professionals",
+      "channel": "Marketplace",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q4 FY24",
+      "scenario": "two-wheeler model Z for urban professionals via Marketplace in Tier-2/3 towns (Q4 FY24)"
+    },
+    "lens": "Profitability",
+    "industry": "Airlines",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in south zone"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Distributor coverage only 58% of target stores in North zone; weak end-cap presence",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "SMBs",
+      "channel": "Call center",
+      "region": "Delhi-NCR",
+      "timeframe": "Q4 FY26",
+      "scenario": "frozen pizza for SMBs via Call center in Delhi-NCR (Q4 FY26)"
+    },
+    "lens": "Growth",
+    "industry": "Insurance",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in north zone"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "DSO up to 76 days; top 6 customers disputing invoices over quality dispute",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "seniors",
+      "channel": "App",
+      "region": "South zone",
+      "timeframe": "Q3 FY26",
+      "scenario": "two-wheeler model Z for seniors via App in South zone (Q3 FY26)"
+    },
+    "lens": "Customer Experience",
+    "industry": "E-commerce",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Reduce app/website failures",
+    "specific_reason": "Air freight used on 20% lanes to prevent stockouts; cost +25% vs plan",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "urban professionals",
+      "channel": "App",
+      "region": "South zone",
+      "timeframe": "Q3 FY25",
+      "scenario": "two-wheeler model Z for urban professionals via App in South zone (Q3 FY25)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Retail",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Arrest market share loss",
+    "specific_reason": "Air freight used on 14% lanes to prevent stockouts; cost +14% vs plan",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "young families",
+      "channel": "D2C website",
+      "region": "South zone",
+      "timeframe": "Q4 FY26",
+      "scenario": "ready-to-eat meal for young families via D2C website in South zone (Q4 FY26)"
+    },
+    "lens": "Pricing",
+    "industry": "Food Delivery",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Tier-1 cities and callbacks exceed 24h",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "seniors",
+      "channel": "Field sales",
+      "region": "East zone",
+      "timeframe": "Q4 FY25",
+      "scenario": "ready-to-eat meal for seniors via Field sales in East zone (Q4 FY25)"
+    },
+    "lens": "Finance",
+    "industry": "Pharma",
+    "group": "sales",
+    "_original_reason": "Low conversion in north zone"
+  },
+  {
+    "broad_problem": "Increase cross-sell/upsell",
+    "specific_reason": "Promo creatives not localized; CTR 2.% vs 6.% benchmark on Instagram",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "delivery-only customers",
+      "channel": "Field sales",
+      "region": "coastal states",
+      "timeframe": "Q1 FY26",
+      "scenario": "smartphone model X for delivery-only customers via Field sales in coastal states (Q1 FY26)"
+    },
+    "lens": "Growth",
+    "industry": "E-commerce",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "Repeat purchase rate down 17% among students after price change",
+    "context": {
+      "product": "savings account",
+      "segment": "students",
+      "channel": "Field sales",
+      "region": "coastal states",
+      "timeframe": "Q2 FY25",
+      "scenario": "savings account for students via Field sales in coastal states (Q2 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "E-commerce",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among enterprise clients"
+  },
+  {
+    "broad_problem": "Improve price realization",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 31% among delivery-only customers",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "seniors",
+      "channel": "Modern Trade",
+      "region": "coastal states",
+      "timeframe": "Q3 FY26",
+      "scenario": "monthly OTT plan for seniors via Modern Trade in coastal states (Q3 FY26)"
+    },
+    "lens": "Pricing",
+    "industry": "Insurance",
+    "group": "product",
+    "_original_reason": "Variant rationalization needed; too many SKUs"
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "DSO up to 79 days; top 3 customers disputing invoices over billing mismatch",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "enterprise clients",
+      "channel": "D2C website",
+      "region": "Delhi-NCR",
+      "timeframe": "Q2 FY26",
+      "scenario": "monthly OTT plan for enterprise clients via D2C website in Delhi-NCR (Q2 FY26)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Automobiles",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Our shelf price 19% higher than Brand B in Tier-1 cities due to freight surcharge",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "SMBs",
+      "channel": "Modern Trade",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q4 FY24",
+      "scenario": "yogurt cup 100g for SMBs via Modern Trade in Tier-2/3 towns (Q4 FY24)"
+    },
+    "lens": "Value Chain",
+    "industry": "Automobiles",
+    "group": "price",
+    "_original_reason": "Price feels high for young families"
+  },
+  {
+    "broad_problem": "Improve price realization",
+    "specific_reason": "Distributor coverage only 51% of target stores in coastal states; weak end-cap presence",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "seniors",
+      "channel": "Call center",
+      "region": "South zone",
+      "timeframe": "Q4 FY25",
+      "scenario": "credit card Platinum for seniors via Call center in South zone (Q4 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "Telecom",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in Tier-1 cities"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Distributor coverage only 31% of target stores in Mumbai MMR; weak end-cap presence",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "delivery-only customers",
+      "channel": "Field sales",
+      "region": "West zone",
+      "timeframe": "Q1 FY25",
+      "scenario": "credit card Platinum for delivery-only customers via Field sales in West zone (Q1 FY25)"
+    },
+    "lens": "Growth",
+    "industry": "Logistics",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in Tier-2/3 towns"
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 2% of sessions",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "students",
+      "channel": "Marketplace",
+      "region": "Hyderabad",
+      "timeframe": "Q1 FY26",
+      "scenario": "sparkling drink 500ml for students via Marketplace in Hyderabad (Q1 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "FMCG",
+    "group": "tech",
+    "_original_reason": "App latency spikes during peak hours"
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 14% among seniors",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "young families",
+      "channel": "Marketplace",
+      "region": "Tier-1 cities",
+      "timeframe": "Q2 FY24",
+      "scenario": "sparkling drink 500ml for young families via Marketplace in Tier-1 cities (Q2 FY24)"
+    },
+    "lens": "Value Chain",
+    "industry": "Pharma",
+    "group": "product",
+    "_original_reason": "Variant rationalization needed; too many SKUs"
+  },
+  {
+    "broad_problem": "Revive declining product line",
+    "specific_reason": "Air freight used on 15% lanes to prevent stockouts; cost +11% vs plan",
+    "context": {
+      "product": "protein bar",
+      "segment": "urban professionals",
+      "channel": "Marketplace",
+      "region": "Delhi-NCR",
+      "timeframe": "Q3 FY25",
+      "scenario": "protein bar for urban professionals via Marketplace in Delhi-NCR (Q3 FY25)"
+    },
+    "lens": "4Ps",
+    "industry": "Retail",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Increase online conversion",
+    "specific_reason": "Promo creatives not localized; CTR 2.% vs 6.% benchmark on Search",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "students",
+      "channel": "General Trade",
+      "region": "Bengaluru",
+      "timeframe": "Q1 FY25",
+      "scenario": "premium shampoo 200ml for students via General Trade in Bengaluru (Q1 FY25)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Banking",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Improve brand health",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 3.% benchmark on YouTube",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "urban professionals",
+      "channel": "Marketplace",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q3 FY26",
+      "scenario": "smartphone model X for urban professionals via Marketplace in Tier-2/3 towns (Q3 FY26)"
+    },
+    "lens": "4Ps",
+    "industry": "Automobiles",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 37% among seniors",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "seniors",
+      "channel": "Call center",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q3 FY24",
+      "scenario": "frozen pizza for seniors via Call center in Tier-2/3 towns (Q3 FY24)"
+    },
+    "lens": "Pricing",
+    "industry": "Insurance",
+    "group": "product",
+    "_original_reason": "Variant rationalization needed; too many SKUs"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Air freight used on 14% lanes to prevent stockouts; cost +21% vs plan",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "urban professionals",
+      "channel": "Field sales",
+      "region": "East zone",
+      "timeframe": "Q4 FY26",
+      "scenario": "two-wheeler model Z for urban professionals via Field sales in East zone (Q4 FY26)"
+    },
+    "lens": "Growth",
+    "industry": "Insurance",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Arrest market share loss",
+    "specific_reason": "DSO up to 72 days; top 7 customers disputing invoices over quality dispute",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "enterprise clients",
+      "channel": "App",
+      "region": "Bengaluru",
+      "timeframe": "Q4 FY25",
+      "scenario": "premium shampoo 200ml for enterprise clients via App in Bengaluru (Q4 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "Telecom",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Delhi-NCR and callbacks exceed 24h",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "delivery-only customers",
+      "channel": "General Trade",
+      "region": "West zone",
+      "timeframe": "Q4 FY24",
+      "scenario": "smartphone model X for delivery-only customers via General Trade in West zone (Q4 FY24)"
+    },
+    "lens": "Profitability",
+    "industry": "Logistics",
+    "group": "sales",
+    "_original_reason": "Low conversion in Tier-1 cities"
+  },
+  {
+    "broad_problem": "Improve price realization",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 37% among students",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "SMBs",
+      "channel": "Field sales",
+      "region": "East zone",
+      "timeframe": "Q1 FY25",
+      "scenario": "yogurt cup 100g for SMBs via Field sales in East zone (Q1 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "Logistics",
+    "group": "product",
+    "_original_reason": "Variant rationalization needed; too many SKUs"
+  },
+  {
+    "broad_problem": "Restore margins",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 18% among SMBs",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "seniors",
+      "channel": "Marketplace",
+      "region": "East zone",
+      "timeframe": "Q3 FY25",
+      "scenario": "premium shampoo 200ml for seniors via Marketplace in East zone (Q3 FY25)"
+    },
+    "lens": "Profitability",
+    "industry": "Telecom",
+    "group": "product",
+    "_original_reason": "Variant rationalization needed; too many SKUs"
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 6.% benchmark on YouTube",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "SMBs",
+      "channel": "Modern Trade",
+      "region": "Mumbai MMR",
+      "timeframe": "Q2 FY24",
+      "scenario": "credit card Platinum for SMBs via Modern Trade in Mumbai MMR (Q2 FY24)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Airlines",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "Spillage rate rose to 4% at Plant-1 after changeover; capper jams every 5 minutes",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "delivery-only customers",
+      "channel": "Marketplace",
+      "region": "Delhi-NCR",
+      "timeframe": "Q4 FY25",
+      "scenario": "frozen pizza for delivery-only customers via Marketplace in Delhi-NCR (Q4 FY25)"
+    },
+    "lens": "Finance",
+    "industry": "Insurance",
+    "group": "operations",
+    "_original_reason": "Pick/pack overtime surging on weekends"
+  },
+  {
+    "broad_problem": "Increase cross-sell/upsell",
+    "specific_reason": "Air freight used on 27% lanes to prevent stockouts; cost +24% vs plan",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "seniors",
+      "channel": "Marketplace",
+      "region": "West zone",
+      "timeframe": "Q3 FY25",
+      "scenario": "smartphone model X for seniors via Marketplace in West zone (Q3 FY25)"
+    },
+    "lens": "Growth",
+    "industry": "Food Delivery",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Improve ROIC",
+    "specific_reason": "Our shelf price 14% higher than Brand C in South zone due to freight surcharge",
+    "context": {
+      "product": "savings account",
+      "segment": "seniors",
+      "channel": "Call center",
+      "region": "East zone",
+      "timeframe": "Q4 FY25",
+      "scenario": "savings account for seniors via Call center in East zone (Q4 FY25)"
+    },
+    "lens": "Finance",
+    "industry": "Retail",
+    "group": "price",
+    "_original_reason": "Price feels high for young families"
+  },
+  {
+    "broad_problem": "Reduce app/website failures",
+    "specific_reason": "DSO up to 79 days; top 5 customers disputing invoices over discount eligibility",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "enterprise clients",
+      "channel": "Marketplace",
+      "region": "East zone",
+      "timeframe": "Q1 FY26",
+      "scenario": "ready-to-eat meal for enterprise clients via Marketplace in East zone (Q1 FY26)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Food Delivery",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Improve ROIC",
+    "specific_reason": "Air freight used on 36% lanes to prevent stockouts; cost +14% vs plan",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "enterprise clients",
+      "channel": "Retail stores",
+      "region": "West zone",
+      "timeframe": "Q3 FY24",
+      "scenario": "smartphone model X for enterprise clients via Retail stores in West zone (Q3 FY24)"
+    },
+    "lens": "Finance",
+    "industry": "Automobiles",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Revive declining product line",
+    "specific_reason": "Spillage rate rose to 12% at Plant-2 after changeover; capper jams every 5 minutes",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "young families",
+      "channel": "Call center",
+      "region": "North zone",
+      "timeframe": "Q3 FY24",
+      "scenario": "credit card Platinum for young families via Call center in North zone (Q3 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "Healthcare Providers",
+    "group": "operations",
+    "_original_reason": "Pick/pack overtime surging on weekends"
+  },
+  {
+    "broad_problem": "Improve brand health",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 5.% benchmark on YouTube",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "urban professionals",
+      "channel": "App",
+      "region": "North zone",
+      "timeframe": "Q4 FY24",
+      "scenario": "sparkling drink 500ml for urban professionals via App in North zone (Q4 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "Healthcare Providers",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 40% among delivery-only customers",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "seniors",
+      "channel": "Call center",
+      "region": "North zone",
+      "timeframe": "Q1 FY25",
+      "scenario": "two-wheeler model Z for seniors via Call center in North zone (Q1 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "E-commerce",
+    "group": "product",
+    "_original_reason": "Variant rationalization needed; too many SKUs"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "Distributor coverage only 66% of target stores in Hyderabad; weak end-cap presence",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "urban professionals",
+      "channel": "General Trade",
+      "region": "coastal states",
+      "timeframe": "Q4 FY24",
+      "scenario": "two-wheeler model Z for urban professionals via General Trade in coastal states (Q4 FY24)"
+    },
+    "lens": "Finance",
+    "industry": "FMCG",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in metro cores"
+  },
+  {
+    "broad_problem": "Revive declining product line",
+    "specific_reason": "Repeat purchase rate down 17% among urban professionals after price change",
+    "context": {
+      "product": "protein bar",
+      "segment": "urban professionals",
+      "channel": "D2C website",
+      "region": "North zone",
+      "timeframe": "Q3 FY24",
+      "scenario": "protein bar for urban professionals via D2C website in North zone (Q3 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "Logistics",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among seniors"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "Repeat purchase rate down 22% among seniors after price change",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "delivery-only customers",
+      "channel": "Field sales",
+      "region": "Bengaluru",
+      "timeframe": "Q2 FY26",
+      "scenario": "frozen pizza for delivery-only customers via Field sales in Bengaluru (Q2 FY26)"
+    },
+    "lens": "Finance",
+    "industry": "Airlines",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among urban professionals"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "DSO up to 51 days; top 6 customers disputing invoices over discount eligibility",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "students",
+      "channel": "Field sales",
+      "region": "West zone",
+      "timeframe": "Q1 FY26",
+      "scenario": "two-wheeler model Z for students via Field sales in West zone (Q1 FY26)"
+    },
+    "lens": "Growth",
+    "industry": "Automobiles",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Revive declining product line",
+    "specific_reason": "Repeat purchase rate down 27% among urban professionals after price change",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "enterprise clients",
+      "channel": "General Trade",
+      "region": "North zone",
+      "timeframe": "Q2 FY24",
+      "scenario": "credit card Platinum for enterprise clients via General Trade in North zone (Q2 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "Insurance",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among SMBs"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "Distributor coverage only 32% of target stores in South zone; weak end-cap presence",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "urban professionals",
+      "channel": "Field sales",
+      "region": "Delhi-NCR",
+      "timeframe": "Q4 FY25",
+      "scenario": "premium shampoo 200ml for urban professionals via Field sales in Delhi-NCR (Q4 FY25)"
+    },
+    "lens": "Finance",
+    "industry": "Healthcare Providers",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in south zone"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "DSO up to 59 days; top 7 customers disputing invoices over discount eligibility",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "enterprise clients",
+      "channel": "App",
+      "region": "Delhi-NCR",
+      "timeframe": "Q1 FY26",
+      "scenario": "credit card Platinum for enterprise clients via App in Delhi-NCR (Q1 FY26)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Food Delivery",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Repeat purchase rate down 14% among urban professionals after price change",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "urban professionals",
+      "channel": "Marketplace",
+      "region": "Hyderabad",
+      "timeframe": "Q2 FY25",
+      "scenario": "monthly OTT plan for urban professionals via Marketplace in Hyderabad (Q2 FY25)"
+    },
+    "lens": "4Ps",
+    "industry": "Banking",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among enterprise clients"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Tier-2/3 towns and callbacks exceed 24h",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "young families",
+      "channel": "App",
+      "region": "Bengaluru",
+      "timeframe": "Q3 FY25",
+      "scenario": "sparkling drink 500ml for young families via App in Bengaluru (Q3 FY25)"
+    },
+    "lens": "Growth",
+    "industry": "Telecom",
+    "group": "sales",
+    "_original_reason": "Low conversion in coastal states"
+  },
+  {
+    "broad_problem": "Reduce stockouts",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 6% of sessions",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "enterprise clients",
+      "channel": "App",
+      "region": "coastal states",
+      "timeframe": "Q3 FY26",
+      "scenario": "two-wheeler model Z for enterprise clients via App in coastal states (Q3 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "Airlines",
+    "group": "tech",
+    "_original_reason": "App latency spikes during peak hours"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Air freight used on 33% lanes to prevent stockouts; cost +18% vs plan",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "seniors",
+      "channel": "General Trade",
+      "region": "Bengaluru",
+      "timeframe": "Q1 FY25",
+      "scenario": "two-wheeler model Z for seniors via General Trade in Bengaluru (Q1 FY25)"
+    },
+    "lens": "Profitability",
+    "industry": "Logistics",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Increase online conversion",
+    "specific_reason": "Repeat purchase rate down 28% among SMBs after price change",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "students",
+      "channel": "Modern Trade",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q2 FY26",
+      "scenario": "yogurt cup 100g for students via Modern Trade in Tier-2/3 towns (Q2 FY26)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Automobiles",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among seniors"
+  },
+  {
+    "broad_problem": "Increase online conversion",
+    "specific_reason": "DSO up to 75 days; top 10 customers disputing invoices over quality dispute",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "delivery-only customers",
+      "channel": "App",
+      "region": "Bengaluru",
+      "timeframe": "Q1 FY24",
+      "scenario": "sparkling drink 500ml for delivery-only customers via App in Bengaluru (Q1 FY24)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Healthcare Providers",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Increase online conversion",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Delhi-NCR and callbacks exceed 24h",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "SMBs",
+      "channel": "Field sales",
+      "region": "Hyderabad",
+      "timeframe": "Q4 FY24",
+      "scenario": "premium shampoo 200ml for SMBs via Field sales in Hyderabad (Q4 FY24)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Pharma",
+    "group": "sales",
+    "_original_reason": "Low conversion in Tier-1 cities"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "DSO up to 66 days; top 9 customers disputing invoices over billing mismatch",
+    "context": {
+      "product": "savings account",
+      "segment": "seniors",
+      "channel": "Call center",
+      "region": "East zone",
+      "timeframe": "Q1 FY24",
+      "scenario": "savings account for seniors via Call center in East zone (Q1 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "Pharma",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Arrest market share loss",
+    "specific_reason": "Our shelf price 7% higher than Brand C in West zone due to freight surcharge",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "enterprise clients",
+      "channel": "Field sales",
+      "region": "Mumbai MMR",
+      "timeframe": "Q1 FY25",
+      "scenario": "credit card Platinum for enterprise clients via Field sales in Mumbai MMR (Q1 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "Logistics",
+    "group": "price",
+    "_original_reason": "Price feels high for young families"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Spillage rate rose to 12% at DC-KNH after changeover; capper jams every 6 minutes",
+    "context": {
+      "product": "savings account",
+      "segment": "urban professionals",
+      "channel": "Field sales",
+      "region": "Mumbai MMR",
+      "timeframe": "Q1 FY26",
+      "scenario": "savings account for urban professionals via Field sales in Mumbai MMR (Q1 FY26)"
+    },
+    "lens": "Growth",
+    "industry": "Insurance",
+    "group": "operations",
+    "_original_reason": "Pick/pack overtime surging on weekends"
+  },
+  {
+    "broad_problem": "Increase cross-sell/upsell",
+    "specific_reason": "Repeat purchase rate down 24% among delivery-only customers after price change",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "young families",
+      "channel": "Call center",
+      "region": "Bengaluru",
+      "timeframe": "Q4 FY26",
+      "scenario": "sparkling drink 500ml for young families via Call center in Bengaluru (Q4 FY26)"
+    },
+    "lens": "Growth",
+    "industry": "Logistics",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among enterprise clients"
+  },
+  {
+    "broad_problem": "Revive declining product line",
+    "specific_reason": "Promo creatives not localized; CTR 2.% vs 6.% benchmark on Instagram",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "young families",
+      "channel": "App",
+      "region": "Mumbai MMR",
+      "timeframe": "Q2 FY25",
+      "scenario": "sparkling drink 500ml for young families via App in Mumbai MMR (Q2 FY25)"
+    },
+    "lens": "4Ps",
+    "industry": "Telecom",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Spillage rate rose to 4% at DC-HYD after changeover; capper jams every 6 minutes",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "enterprise clients",
+      "channel": "Marketplace",
+      "region": "North zone",
+      "timeframe": "Q3 FY26",
+      "scenario": "sparkling drink 500ml for enterprise clients via Marketplace in North zone (Q3 FY26)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Retail",
+    "group": "operations",
+    "_original_reason": "Pick/pack overtime surging on weekends"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in North zone and callbacks exceed 24h",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "young families",
+      "channel": "General Trade",
+      "region": "Delhi-NCR",
+      "timeframe": "Q1 FY26",
+      "scenario": "ready-to-eat meal for young families via General Trade in Delhi-NCR (Q1 FY26)"
+    },
+    "lens": "Profitability",
+    "industry": "FMCG",
+    "group": "sales",
+    "_original_reason": "Low conversion in metro cores"
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Repeat purchase rate down 25% among seniors after price change",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "enterprise clients",
+      "channel": "App",
+      "region": "Mumbai MMR",
+      "timeframe": "Q3 FY25",
+      "scenario": "two-wheeler model Z for enterprise clients via App in Mumbai MMR (Q3 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Automobiles",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among SMBs"
+  },
+  {
+    "broad_problem": "Reduce stockouts",
+    "specific_reason": "Distributor coverage only 62% of target stores in North zone; weak end-cap presence",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "seniors",
+      "channel": "D2C website",
+      "region": "coastal states",
+      "timeframe": "Q2 FY26",
+      "scenario": "smartphone model X for seniors via D2C website in coastal states (Q2 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "Airlines",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in south zone"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "Air freight used on 19% lanes to prevent stockouts; cost +17% vs plan",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "students",
+      "channel": "Field sales",
+      "region": "East zone",
+      "timeframe": "Q3 FY24",
+      "scenario": "ready-to-eat meal for students via Field sales in East zone (Q3 FY24)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Airlines",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Air freight used on 25% lanes to prevent stockouts; cost +19% vs plan",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "SMBs",
+      "channel": "Retail stores",
+      "region": "North zone",
+      "timeframe": "Q4 FY26",
+      "scenario": "yogurt cup 100g for SMBs via Retail stores in North zone (Q4 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "Banking",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Reduce stockouts",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 6.% benchmark on Instagram",
+    "context": {
+      "product": "savings account",
+      "segment": "SMBs",
+      "channel": "Field sales",
+      "region": "Delhi-NCR",
+      "timeframe": "Q3 FY24",
+      "scenario": "savings account for SMBs via Field sales in Delhi-NCR (Q3 FY24)"
+    },
+    "lens": "Value Chain",
+    "industry": "Food Delivery",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Repeat purchase rate down 30% among young families after price change",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "urban professionals",
+      "channel": "Call center",
+      "region": "Delhi-NCR",
+      "timeframe": "Q4 FY25",
+      "scenario": "monthly OTT plan for urban professionals via Call center in Delhi-NCR (Q4 FY25)"
+    },
+    "lens": "Growth",
+    "industry": "Insurance",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among students"
+  },
+  {
+    "broad_problem": "Revive declining product line",
+    "specific_reason": "Distributor coverage only 58% of target stores in Tier-2/3 towns; weak end-cap presence",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "urban professionals",
+      "channel": "D2C website",
+      "region": "Mumbai MMR",
+      "timeframe": "Q3 FY24",
+      "scenario": "two-wheeler model Z for urban professionals via D2C website in Mumbai MMR (Q3 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "FMCG",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in metro cores"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "Distributor coverage only 39% of target stores in Tier-2/3 towns; weak end-cap presence",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "seniors",
+      "channel": "Modern Trade",
+      "region": "North zone",
+      "timeframe": "Q4 FY26",
+      "scenario": "frozen pizza for seniors via Modern Trade in North zone (Q4 FY26)"
+    },
+    "lens": "Finance",
+    "industry": "Airlines",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in Tier-1 cities"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Distributor coverage only 35% of target stores in East zone; weak end-cap presence",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "delivery-only customers",
+      "channel": "App",
+      "region": "East zone",
+      "timeframe": "Q4 FY26",
+      "scenario": "two-wheeler model Z for delivery-only customers via App in East zone (Q4 FY26)"
+    },
+    "lens": "Profitability",
+    "industry": "E-commerce",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in Tier-2/3 towns"
+  },
+  {
+    "broad_problem": "Increase online conversion",
+    "specific_reason": "Our shelf price 6% higher than Regional Challenger in Tier-2/3 towns due to freight surcharge",
+    "context": {
+      "product": "protein bar",
+      "segment": "delivery-only customers",
+      "channel": "Field sales",
+      "region": "East zone",
+      "timeframe": "Q4 FY26",
+      "scenario": "protein bar for delivery-only customers via Field sales in East zone (Q4 FY26)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Healthcare Providers",
+    "group": "price",
+    "_original_reason": "Price feels high for young families"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "DSO up to 51 days; top 4 customers disputing invoices over billing mismatch",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "enterprise clients",
+      "channel": "App",
+      "region": "South zone",
+      "timeframe": "Q1 FY25",
+      "scenario": "smartphone model X for enterprise clients via App in South zone (Q1 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "Banking",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 2% of sessions",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "enterprise clients",
+      "channel": "App",
+      "region": "Tier-1 cities",
+      "timeframe": "Q1 FY25",
+      "scenario": "premium shampoo 200ml for enterprise clients via App in Tier-1 cities (Q1 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Pharma",
+    "group": "tech",
+    "_original_reason": "App latency spikes during peak hours"
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Mumbai MMR and callbacks exceed 24h",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "students",
+      "channel": "Call center",
+      "region": "coastal states",
+      "timeframe": "Q2 FY24",
+      "scenario": "credit card Platinum for students via Call center in coastal states (Q2 FY24)"
+    },
+    "lens": "Value Chain",
+    "industry": "Insurance",
+    "group": "sales",
+    "_original_reason": "Low conversion in coastal states"
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Repeat purchase rate down 29% among delivery-only customers after price change",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "SMBs",
+      "channel": "D2C website",
+      "region": "North zone",
+      "timeframe": "Q2 FY24",
+      "scenario": "monthly OTT plan for SMBs via D2C website in North zone (Q2 FY24)"
+    },
+    "lens": "Value Chain",
+    "industry": "FMCG",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among students"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Air freight used on 24% lanes to prevent stockouts; cost +16% vs plan",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "SMBs",
+      "channel": "Marketplace",
+      "region": "Delhi-NCR",
+      "timeframe": "Q2 FY24",
+      "scenario": "monthly OTT plan for SMBs via Marketplace in Delhi-NCR (Q2 FY24)"
+    },
+    "lens": "Growth",
+    "industry": "Pharma",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Reduce app/website failures",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 3.% benchmark on YouTube",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "students",
+      "channel": "Modern Trade",
+      "region": "Delhi-NCR",
+      "timeframe": "Q3 FY26",
+      "scenario": "two-wheeler model Z for students via Modern Trade in Delhi-NCR (Q3 FY26)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "FMCG",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Improve ROIC",
+    "specific_reason": "Promo creatives not localized; CTR 2.% vs 6.% benchmark on YouTube",
+    "context": {
+      "product": "savings account",
+      "segment": "SMBs",
+      "channel": "App",
+      "region": "Hyderabad",
+      "timeframe": "Q4 FY26",
+      "scenario": "savings account for SMBs via App in Hyderabad (Q4 FY26)"
+    },
+    "lens": "Finance",
+    "industry": "Insurance",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Bengaluru and callbacks exceed 24h",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "seniors",
+      "channel": "Retail stores",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q2 FY25",
+      "scenario": "smartphone model X for seniors via Retail stores in Tier-2/3 towns (Q2 FY25)"
+    },
+    "lens": "Finance",
+    "industry": "Telecom",
+    "group": "sales",
+    "_original_reason": "Low conversion in south zone"
+  },
+  {
+    "broad_problem": "Revive declining product line",
+    "specific_reason": "Spillage rate rose to 10% at Bottling Unit-3 after changeover; capper jams every 3 minutes",
+    "context": {
+      "product": "savings account",
+      "segment": "SMBs",
+      "channel": "App",
+      "region": "West zone",
+      "timeframe": "Q1 FY26",
+      "scenario": "savings account for SMBs via App in West zone (Q1 FY26)"
+    },
+    "lens": "4Ps",
+    "industry": "Food Delivery",
+    "group": "operations",
+    "_original_reason": "Pick/pack overtime surging on weekends"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 5.% benchmark on Instagram",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "delivery-only customers",
+      "channel": "Modern Trade",
+      "region": "Bengaluru",
+      "timeframe": "Q4 FY25",
+      "scenario": "yogurt cup 100g for delivery-only customers via Modern Trade in Bengaluru (Q4 FY25)"
+    },
+    "lens": "Growth",
+    "industry": "Pharma",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Our shelf price 8% higher than Brand A in West zone due to freight surcharge",
+    "context": {
+      "product": "protein bar",
+      "segment": "young families",
+      "channel": "App",
+      "region": "Hyderabad",
+      "timeframe": "Q2 FY26",
+      "scenario": "protein bar for young families via App in Hyderabad (Q2 FY26)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Automobiles",
+    "group": "price",
+    "_original_reason": "Price feels high for enterprise clients"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Distributor coverage only 50% of target stores in coastal states; weak end-cap presence",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "urban professionals",
+      "channel": "Call center",
+      "region": "North zone",
+      "timeframe": "Q1 FY25",
+      "scenario": "two-wheeler model Z for urban professionals via Call center in North zone (Q1 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "Automobiles",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in coastal states"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "DSO up to 77 days; top 7 customers disputing invoices over discount eligibility",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "young families",
+      "channel": "D2C website",
+      "region": "Mumbai MMR",
+      "timeframe": "Q3 FY26",
+      "scenario": "premium shampoo 200ml for young families via D2C website in Mumbai MMR (Q3 FY26)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Healthcare Providers",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Improve ROIC",
+    "specific_reason": "Repeat purchase rate down 24% among urban professionals after price change",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "delivery-only customers",
+      "channel": "Retail stores",
+      "region": "West zone",
+      "timeframe": "Q3 FY24",
+      "scenario": "credit card Platinum for delivery-only customers via Retail stores in West zone (Q3 FY24)"
+    },
+    "lens": "Finance",
+    "industry": "Airlines",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among students"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Our shelf price 16% higher than Brand A in coastal states due to freight surcharge",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "delivery-only customers",
+      "channel": "Marketplace",
+      "region": "Hyderabad",
+      "timeframe": "Q4 FY26",
+      "scenario": "premium shampoo 200ml for delivery-only customers via Marketplace in Hyderabad (Q4 FY26)"
+    },
+    "lens": "Profitability",
+    "industry": "Healthcare Providers",
+    "group": "price",
+    "_original_reason": "Price feels high for SMBs"
+  },
+  {
+    "broad_problem": "Reduce stockouts",
+    "specific_reason": "Repeat purchase rate down 18% among SMBs after price change",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "students",
+      "channel": "General Trade",
+      "region": "Delhi-NCR",
+      "timeframe": "Q3 FY26",
+      "scenario": "sparkling drink 500ml for students via General Trade in Delhi-NCR (Q3 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "Logistics",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among SMBs"
+  },
+  {
+    "broad_problem": "Increase cross-sell/upsell",
+    "specific_reason": "Repeat purchase rate down 10% among SMBs after price change",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "delivery-only customers",
+      "channel": "Call center",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q2 FY25",
+      "scenario": "monthly OTT plan for delivery-only customers via Call center in Tier-2/3 towns (Q2 FY25)"
+    },
+    "lens": "Growth",
+    "industry": "Telecom",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among enterprise clients"
+  },
+  {
+    "broad_problem": "Reduce app/website failures",
+    "specific_reason": "Spillage rate rose to 11% at Bottling Unit-3 after changeover; capper jams every 8 minutes",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "students",
+      "channel": "Marketplace",
+      "region": "Hyderabad",
+      "timeframe": "Q1 FY26",
+      "scenario": "frozen pizza for students via Marketplace in Hyderabad (Q1 FY26)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Logistics",
+    "group": "operations",
+    "_original_reason": "Pick/pack overtime surging on weekends"
+  },
+  {
+    "broad_problem": "Revive declining product line",
+    "specific_reason": "Distributor coverage only 61% of target stores in Tier-2/3 towns; weak end-cap presence",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "urban professionals",
+      "channel": "D2C website",
+      "region": "Tier-1 cities",
+      "timeframe": "Q1 FY25",
+      "scenario": "monthly OTT plan for urban professionals via D2C website in Tier-1 cities (Q1 FY25)"
+    },
+    "lens": "4Ps",
+    "industry": "Retail",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in south zone"
+  },
+  {
+    "broad_problem": "Increase cross-sell/upsell",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 6% of sessions",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "young families",
+      "channel": "D2C website",
+      "region": "coastal states",
+      "timeframe": "Q4 FY25",
+      "scenario": "ready-to-eat meal for young families via D2C website in coastal states (Q4 FY25)"
+    },
+    "lens": "Growth",
+    "industry": "Retail",
+    "group": "tech",
+    "_original_reason": "App latency spikes during peak hours"
+  },
+  {
+    "broad_problem": "Arrest market share loss",
+    "specific_reason": "DSO up to 84 days; top 9 customers disputing invoices over quality dispute",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "SMBs",
+      "channel": "D2C website",
+      "region": "coastal states",
+      "timeframe": "Q1 FY25",
+      "scenario": "monthly OTT plan for SMBs via D2C website in coastal states (Q1 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "Food Delivery",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Improve price realization",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in South zone and callbacks exceed 24h",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "enterprise clients",
+      "channel": "Call center",
+      "region": "South zone",
+      "timeframe": "Q4 FY25",
+      "scenario": "sparkling drink 500ml for enterprise clients via Call center in South zone (Q4 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "Automobiles",
+    "group": "sales",
+    "_original_reason": "Low conversion in south zone"
+  },
+  {
+    "broad_problem": "Improve brand health",
+    "specific_reason": "DSO up to 70 days; top 7 customers disputing invoices over discount eligibility",
+    "context": {
+      "product": "savings account",
+      "segment": "urban professionals",
+      "channel": "Call center",
+      "region": "Mumbai MMR",
+      "timeframe": "Q3 FY24",
+      "scenario": "savings account for urban professionals via Call center in Mumbai MMR (Q3 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "Pharma",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 6% of sessions",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "delivery-only customers",
+      "channel": "Retail stores",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q2 FY26",
+      "scenario": "ready-to-eat meal for delivery-only customers via Retail stores in Tier-2/3 towns (Q2 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "FMCG",
+    "group": "tech",
+    "_original_reason": "App latency spikes during peak hours"
+  },
+  {
+    "broad_problem": "Reduce app/website failures",
+    "specific_reason": "Air freight used on 16% lanes to prevent stockouts; cost +10% vs plan",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "urban professionals",
+      "channel": "Call center",
+      "region": "South zone",
+      "timeframe": "Q2 FY26",
+      "scenario": "sparkling drink 500ml for urban professionals via Call center in South zone (Q2 FY26)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Healthcare Providers",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Increase online conversion",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 5.% benchmark on Instagram",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "young families",
+      "channel": "Marketplace",
+      "region": "South zone",
+      "timeframe": "Q3 FY24",
+      "scenario": "frozen pizza for young families via Marketplace in South zone (Q3 FY24)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Automobiles",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "Spillage rate rose to 4% at Plant-2 after changeover; capper jams every 3 minutes",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "SMBs",
+      "channel": "App",
+      "region": "North zone",
+      "timeframe": "Q1 FY26",
+      "scenario": "premium shampoo 200ml for SMBs via App in North zone (Q1 FY26)"
+    },
+    "lens": "Finance",
+    "industry": "Telecom",
+    "group": "operations",
+    "_original_reason": "Pick/pack overtime surging on weekends"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "Distributor coverage only 41% of target stores in West zone; weak end-cap presence",
+    "context": {
+      "product": "savings account",
+      "segment": "delivery-only customers",
+      "channel": "Marketplace",
+      "region": "Bengaluru",
+      "timeframe": "Q3 FY24",
+      "scenario": "savings account for delivery-only customers via Marketplace in Bengaluru (Q3 FY24)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Airlines",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in Tier-1 cities"
+  },
+  {
+    "broad_problem": "Increase online conversion",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 12% among seniors",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "young families",
+      "channel": "Field sales",
+      "region": "Mumbai MMR",
+      "timeframe": "Q1 FY26",
+      "scenario": "sparkling drink 500ml for young families via Field sales in Mumbai MMR (Q1 FY26)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Insurance",
+    "group": "product",
+    "_original_reason": "Variant rationalization needed; too many SKUs"
+  },
+  {
+    "broad_problem": "Arrest market share loss",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 3.% benchmark on Search",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "delivery-only customers",
+      "channel": "Call center",
+      "region": "Mumbai MMR",
+      "timeframe": "Q1 FY25",
+      "scenario": "two-wheeler model Z for delivery-only customers via Call center in Mumbai MMR (Q1 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "FMCG",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Restore margins",
+    "specific_reason": "Distributor coverage only 60% of target stores in coastal states; weak end-cap presence",
+    "context": {
+      "product": "protein bar",
+      "segment": "SMBs",
+      "channel": "App",
+      "region": "Delhi-NCR",
+      "timeframe": "Q1 FY24",
+      "scenario": "protein bar for SMBs via App in Delhi-NCR (Q1 FY24)"
+    },
+    "lens": "Profitability",
+    "industry": "Banking",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in coastal states"
+  },
+  {
+    "broad_problem": "Arrest market share loss",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Tier-2/3 towns and callbacks exceed 24h",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "enterprise clients",
+      "channel": "General Trade",
+      "region": "Delhi-NCR",
+      "timeframe": "Q4 FY24",
+      "scenario": "monthly OTT plan for enterprise clients via General Trade in Delhi-NCR (Q4 FY24)"
+    },
+    "lens": "Pricing",
+    "industry": "FMCG",
+    "group": "sales",
+    "_original_reason": "Low conversion in coastal states"
+  },
+  {
+    "broad_problem": "Reduce app/website failures",
+    "specific_reason": "Promo creatives not localized; CTR 2.% vs 6.% benchmark on Search",
+    "context": {
+      "product": "savings account",
+      "segment": "SMBs",
+      "channel": "D2C website",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q2 FY25",
+      "scenario": "savings account for SMBs via D2C website in Tier-2/3 towns (Q2 FY25)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Insurance",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Reduce app/website failures",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 4.% benchmark on YouTube",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "students",
+      "channel": "Retail stores",
+      "region": "Mumbai MMR",
+      "timeframe": "Q4 FY24",
+      "scenario": "frozen pizza for students via Retail stores in Mumbai MMR (Q4 FY24)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Airlines",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Our shelf price 18% higher than Brand A in East zone due to freight surcharge",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "young families",
+      "channel": "Field sales",
+      "region": "East zone",
+      "timeframe": "Q4 FY25",
+      "scenario": "two-wheeler model Z for young families via Field sales in East zone (Q4 FY25)"
+    },
+    "lens": "Profitability",
+    "industry": "Banking",
+    "group": "price",
+    "_original_reason": "Price feels high for SMBs"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 39% among seniors",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "students",
+      "channel": "App",
+      "region": "East zone",
+      "timeframe": "Q2 FY26",
+      "scenario": "monthly OTT plan for students via App in East zone (Q2 FY26)"
+    },
+    "lens": "Profitability",
+    "industry": "Telecom",
+    "group": "product",
+    "_original_reason": "Variant rationalization needed; too many SKUs"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Spillage rate rose to 9% at Plant-2 after changeover; capper jams every 7 minutes",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "urban professionals",
+      "channel": "General Trade",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q4 FY24",
+      "scenario": "ready-to-eat meal for urban professionals via General Trade in Tier-2/3 towns (Q4 FY24)"
+    },
+    "lens": "Pricing",
+    "industry": "Automobiles",
+    "group": "operations",
+    "_original_reason": "Pick/pack overtime surging on weekends"
+  },
+  {
+    "broad_problem": "Reduce stockouts",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 4% of sessions",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "SMBs",
+      "channel": "Call center",
+      "region": "Hyderabad",
+      "timeframe": "Q1 FY25",
+      "scenario": "sparkling drink 500ml for SMBs via Call center in Hyderabad (Q1 FY25)"
+    },
+    "lens": "Value Chain",
+    "industry": "Food Delivery",
+    "group": "tech",
+    "_original_reason": "App latency spikes during peak hours"
+  },
+  {
+    "broad_problem": "Improve ROIC",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in West zone and callbacks exceed 24h",
+    "context": {
+      "product": "protein bar",
+      "segment": "delivery-only customers",
+      "channel": "Field sales",
+      "region": "Tier-1 cities",
+      "timeframe": "Q3 FY26",
+      "scenario": "protein bar for delivery-only customers via Field sales in Tier-1 cities (Q3 FY26)"
+    },
+    "lens": "Finance",
+    "industry": "Automobiles",
+    "group": "sales",
+    "_original_reason": "Low conversion in metro cores"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "DSO up to 51 days; top 8 customers disputing invoices over quality dispute",
+    "context": {
+      "product": "savings account",
+      "segment": "urban professionals",
+      "channel": "Marketplace",
+      "region": "North zone",
+      "timeframe": "Q4 FY24",
+      "scenario": "savings account for urban professionals via Marketplace in North zone (Q4 FY24)"
+    },
+    "lens": "Finance",
+    "industry": "Food Delivery",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Improve ROIC",
+    "specific_reason": "DSO up to 80 days; top 3 customers disputing invoices over quality dispute",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "delivery-only customers",
+      "channel": "App",
+      "region": "Bengaluru",
+      "timeframe": "Q2 FY25",
+      "scenario": "ready-to-eat meal for delivery-only customers via App in Bengaluru (Q2 FY25)"
+    },
+    "lens": "Finance",
+    "industry": "Healthcare Providers",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 4.% benchmark on Instagram",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "young families",
+      "channel": "App",
+      "region": "West zone",
+      "timeframe": "Q3 FY25",
+      "scenario": "sparkling drink 500ml for young families via App in West zone (Q3 FY25)"
+    },
+    "lens": "Growth",
+    "industry": "Airlines",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Repeat purchase rate down 30% among urban professionals after price change",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "enterprise clients",
+      "channel": "Field sales",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q2 FY26",
+      "scenario": "yogurt cup 100g for enterprise clients via Field sales in Tier-2/3 towns (Q2 FY26)"
+    },
+    "lens": "4Ps",
+    "industry": "Food Delivery",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among seniors"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "DSO up to 66 days; top 5 customers disputing invoices over quality dispute",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "enterprise clients",
+      "channel": "Marketplace",
+      "region": "coastal states",
+      "timeframe": "Q4 FY25",
+      "scenario": "ready-to-eat meal for enterprise clients via Marketplace in coastal states (Q4 FY25)"
+    },
+    "lens": "4Ps",
+    "industry": "Healthcare Providers",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Our shelf price 9% higher than Brand B in Bengaluru due to freight surcharge",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "enterprise clients",
+      "channel": "Call center",
+      "region": "Bengaluru",
+      "timeframe": "Q1 FY24",
+      "scenario": "credit card Platinum for enterprise clients via Call center in Bengaluru (Q1 FY24)"
+    },
+    "lens": "Pricing",
+    "industry": "Banking",
+    "group": "price",
+    "_original_reason": "Price feels high for students"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Promo creatives not localized; CTR 2.% vs 6.% benchmark on Search",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "enterprise clients",
+      "channel": "General Trade",
+      "region": "West zone",
+      "timeframe": "Q4 FY26",
+      "scenario": "sparkling drink 500ml for enterprise clients via General Trade in West zone (Q4 FY26)"
+    },
+    "lens": "4Ps",
+    "industry": "Healthcare Providers",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Repeat purchase rate down 23% among urban professionals after price change",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "seniors",
+      "channel": "App",
+      "region": "South zone",
+      "timeframe": "Q1 FY25",
+      "scenario": "two-wheeler model Z for seniors via App in South zone (Q1 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Logistics",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among seniors"
+  },
+  {
+    "broad_problem": "Improve ROIC",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 6.% benchmark on Search",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "enterprise clients",
+      "channel": "Retail stores",
+      "region": "Mumbai MMR",
+      "timeframe": "Q3 FY24",
+      "scenario": "credit card Platinum for enterprise clients via Retail stores in Mumbai MMR (Q3 FY24)"
+    },
+    "lens": "Finance",
+    "industry": "Healthcare Providers",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 4% of sessions",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "urban professionals",
+      "channel": "Marketplace",
+      "region": "West zone",
+      "timeframe": "Q2 FY24",
+      "scenario": "sparkling drink 500ml for urban professionals via Marketplace in West zone (Q2 FY24)"
+    },
+    "lens": "4Ps",
+    "industry": "Insurance",
+    "group": "tech",
+    "_original_reason": "App latency spikes during peak hours"
+  },
+  {
+    "broad_problem": "Revive declining product line",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 5% of sessions",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "students",
+      "channel": "General Trade",
+      "region": "Tier-1 cities",
+      "timeframe": "Q4 FY26",
+      "scenario": "credit card Platinum for students via General Trade in Tier-1 cities (Q4 FY26)"
+    },
+    "lens": "4Ps",
+    "industry": "Airlines",
+    "group": "tech",
+    "_original_reason": "App latency spikes during peak hours"
+  },
+  {
+    "broad_problem": "Reduce stockouts",
+    "specific_reason": "Promo creatives not localized; CTR 2.% vs 3.% benchmark on YouTube",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "young families",
+      "channel": "Field sales",
+      "region": "Mumbai MMR",
+      "timeframe": "Q2 FY26",
+      "scenario": "premium shampoo 200ml for young families via Field sales in Mumbai MMR (Q2 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "Food Delivery",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "DSO up to 81 days; top 9 customers disputing invoices over billing mismatch",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "seniors",
+      "channel": "Modern Trade",
+      "region": "Delhi-NCR",
+      "timeframe": "Q1 FY25",
+      "scenario": "sparkling drink 500ml for seniors via Modern Trade in Delhi-NCR (Q1 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Insurance",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Improve price realization",
+    "specific_reason": "Promo creatives not localized; CTR 2.% vs 4.% benchmark on Search",
+    "context": {
+      "product": "protein bar",
+      "segment": "seniors",
+      "channel": "App",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q4 FY24",
+      "scenario": "protein bar for seniors via App in Tier-2/3 towns (Q4 FY24)"
+    },
+    "lens": "Pricing",
+    "industry": "Telecom",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 3% of sessions",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "delivery-only customers",
+      "channel": "Call center",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q4 FY24",
+      "scenario": "two-wheeler model Z for delivery-only customers via Call center in Tier-2/3 towns (Q4 FY24)"
+    },
+    "lens": "Profitability",
+    "industry": "Retail",
+    "group": "tech",
+    "_original_reason": "App latency spikes during peak hours"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in West zone and callbacks exceed 24h",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "SMBs",
+      "channel": "Field sales",
+      "region": "Mumbai MMR",
+      "timeframe": "Q1 FY25",
+      "scenario": "monthly OTT plan for SMBs via Field sales in Mumbai MMR (Q1 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Pharma",
+    "group": "sales",
+    "_original_reason": "Low conversion in metro cores"
+  },
+  {
+    "broad_problem": "Reduce stockouts",
+    "specific_reason": "Repeat purchase rate down 30% among urban professionals after price change",
+    "context": {
+      "product": "savings account",
+      "segment": "young families",
+      "channel": "Call center",
+      "region": "North zone",
+      "timeframe": "Q1 FY26",
+      "scenario": "savings account for young families via Call center in North zone (Q1 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "Telecom",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among SMBs"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "Repeat purchase rate down 30% among delivery-only customers after price change",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "SMBs",
+      "channel": "Marketplace",
+      "region": "East zone",
+      "timeframe": "Q3 FY26",
+      "scenario": "frozen pizza for SMBs via Marketplace in East zone (Q3 FY26)"
+    },
+    "lens": "Finance",
+    "industry": "Healthcare Providers",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among urban professionals"
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "DSO up to 56 days; top 5 customers disputing invoices over short shipments",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "young families",
+      "channel": "General Trade",
+      "region": "North zone",
+      "timeframe": "Q3 FY24",
+      "scenario": "premium shampoo 200ml for young families via General Trade in North zone (Q3 FY24)"
+    },
+    "lens": "Customer Experience",
+    "industry": "E-commerce",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Bengaluru and callbacks exceed 24h",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "delivery-only customers",
+      "channel": "Retail stores",
+      "region": "Delhi-NCR",
+      "timeframe": "Q4 FY26",
+      "scenario": "premium shampoo 200ml for delivery-only customers via Retail stores in Delhi-NCR (Q4 FY26)"
+    },
+    "lens": "Profitability",
+    "industry": "Banking",
+    "group": "sales",
+    "_original_reason": "Low conversion in north zone"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 5% of sessions",
+    "context": {
+      "product": "protein bar",
+      "segment": "enterprise clients",
+      "channel": "Call center",
+      "region": "Hyderabad",
+      "timeframe": "Q3 FY24",
+      "scenario": "protein bar for enterprise clients via Call center in Hyderabad (Q3 FY24)"
+    },
+    "lens": "Growth",
+    "industry": "E-commerce",
+    "group": "tech",
+    "_original_reason": "App latency spikes during peak hours"
+  },
+  {
+    "broad_problem": "Increase online conversion",
+    "specific_reason": "Repeat purchase rate down 28% among urban professionals after price change",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "seniors",
+      "channel": "Retail stores",
+      "region": "Hyderabad",
+      "timeframe": "Q3 FY25",
+      "scenario": "ready-to-eat meal for seniors via Retail stores in Hyderabad (Q3 FY25)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Airlines",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among urban professionals"
+  },
+  {
+    "broad_problem": "Improve customer experience",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 3.% benchmark on YouTube",
+    "context": {
+      "product": "savings account",
+      "segment": "SMBs",
+      "channel": "General Trade",
+      "region": "West zone",
+      "timeframe": "Q4 FY25",
+      "scenario": "savings account for SMBs via General Trade in West zone (Q4 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "E-commerce",
+    "group": "promotion",
+    "_original_reason": "Promo visibility weak on end-caps"
+  },
+  {
+    "broad_problem": "Improve price realization",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Bengaluru and callbacks exceed 24h",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "urban professionals",
+      "channel": "General Trade",
+      "region": "Bengaluru",
+      "timeframe": "Q4 FY25",
+      "scenario": "credit card Platinum for urban professionals via General Trade in Bengaluru (Q4 FY25)"
+    },
+    "lens": "Pricing",
+    "industry": "Logistics",
+    "group": "sales",
+    "_original_reason": "Low conversion in north zone"
+  },
+  {
+    "broad_problem": "Reduce app/website failures",
+    "specific_reason": "Distributor coverage only 68% of target stores in Delhi-NCR; weak end-cap presence",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "delivery-only customers",
+      "channel": "Modern Trade",
+      "region": "Delhi-NCR",
+      "timeframe": "Q2 FY25",
+      "scenario": "frozen pizza for delivery-only customers via Modern Trade in Delhi-NCR (Q2 FY25)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Retail",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in south zone"
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Repeat purchase rate down 12% among SMBs after price change",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "young families",
+      "channel": "Modern Trade",
+      "region": "Delhi-NCR",
+      "timeframe": "Q1 FY25",
+      "scenario": "frozen pizza for young families via Modern Trade in Delhi-NCR (Q1 FY25)"
+    },
+    "lens": "Customer Experience",
+    "industry": "Retail",
+    "group": "revenue",
+    "_original_reason": "Repeat purchases down among seniors"
+  },
+  {
+    "broad_problem": "Improve working capital",
+    "specific_reason": "DSO up to 78 days; top 5 customers disputing invoices over quality dispute",
+    "context": {
+      "product": "protein bar",
+      "segment": "young families",
+      "channel": "Modern Trade",
+      "region": "South zone",
+      "timeframe": "Q4 FY25",
+      "scenario": "protein bar for young families via Modern Trade in South zone (Q4 FY25)"
+    },
+    "lens": "Finance",
+    "industry": "Telecom",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Arrest market share loss",
+    "specific_reason": "Our shelf price 6% higher than Brand C in Tier-2/3 towns due to freight surcharge",
+    "context": {
+      "product": "savings account",
+      "segment": "students",
+      "channel": "Field sales",
+      "region": "coastal states",
+      "timeframe": "Q3 FY26",
+      "scenario": "savings account for students via Field sales in coastal states (Q3 FY26)"
+    },
+    "lens": "Pricing",
+    "industry": "Banking",
+    "group": "price",
+    "_original_reason": "Price feels high for young families"
+  },
+  {
+    "broad_problem": "Restore margins",
+    "specific_reason": "Our shelf price 9% higher than Brand C in Tier-2/3 towns due to freight surcharge",
+    "context": {
+      "product": "savings account",
+      "segment": "urban professionals",
+      "channel": "Field sales",
+      "region": "West zone",
+      "timeframe": "Q3 FY26",
+      "scenario": "savings account for urban professionals via Field sales in West zone (Q3 FY26)"
+    },
+    "lens": "Profitability",
+    "industry": "Automobiles",
+    "group": "price",
+    "_original_reason": "Price feels high for urban professionals"
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Spillage rate rose to 10% at Plant-2 after changeover; capper jams every 7 minutes",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "enterprise clients",
+      "channel": "D2C website",
+      "region": "East zone",
+      "timeframe": "Q3 FY26",
+      "scenario": "yogurt cup 100g for enterprise clients via D2C website in East zone (Q3 FY26)"
+    },
+    "lens": "Profitability",
+    "industry": "Food Delivery",
+    "group": "operations",
+    "_original_reason": "Pick/pack overtime surging on weekends"
+  },
+  {
+    "broad_problem": "Reduce stockouts",
+    "specific_reason": "DSO up to 87 days; top 4 customers disputing invoices over billing mismatch",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "students",
+      "channel": "Field sales",
+      "region": "Hyderabad",
+      "timeframe": "Q3 FY24",
+      "scenario": "ready-to-eat meal for students via Field sales in Hyderabad (Q3 FY24)"
+    },
+    "lens": "Value Chain",
+    "industry": "Telecom",
+    "group": "working_capital",
+    "_original_reason": "Excess inventory tying up cash"
+  },
+  {
+    "broad_problem": "Improve price realization",
+    "specific_reason": "Distributor coverage only 43% of target stores in East zone; weak end-cap presence",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "students",
+      "channel": "Modern Trade",
+      "region": "East zone",
+      "timeframe": "Q3 FY24",
+      "scenario": "frozen pizza for students via Modern Trade in East zone (Q3 FY24)"
+    },
+    "lens": "Pricing",
+    "industry": "Telecom",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in south zone"
+  },
+  {
+    "broad_problem": "Reduce app/website failures",
+    "specific_reason": "Air freight used on 19% lanes to prevent stockouts; cost +11% vs plan",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "young families",
+      "channel": "Marketplace",
+      "region": "North zone",
+      "timeframe": "Q2 FY24",
+      "scenario": "two-wheeler model Z for young families via Marketplace in North zone (Q2 FY24)"
+    },
+    "lens": "Digital & Tech",
+    "industry": "Telecom",
+    "group": "costs",
+    "_original_reason": "Freight costs up from fuel surcharge"
+  },
+  {
+    "broad_problem": "Grow revenue",
+    "specific_reason": "Our shelf price 9% higher than Regional Challenger in coastal states due to freight surcharge",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "delivery-only customers",
+      "channel": "Modern Trade",
+      "region": "Hyderabad",
+      "timeframe": "Q3 FY26",
+      "scenario": "frozen pizza for delivery-only customers via Modern Trade in Hyderabad (Q3 FY26)"
+    },
+    "lens": "Growth",
+    "industry": "FMCG",
+    "group": "price",
+    "_original_reason": "Price feels high for enterprise clients"
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Distributor coverage only 58% of target stores in Tier-1 cities; weak end-cap presence",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "young families",
+      "channel": "D2C website",
+      "region": "Bengaluru",
+      "timeframe": "Q2 FY26",
+      "scenario": "premium shampoo 200ml for young families via D2C website in Bengaluru (Q2 FY26)"
+    },
+    "lens": "Value Chain",
+    "industry": "E-commerce",
+    "group": "place",
+    "_original_reason": "Distributor coverage gaps in coastal states"
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "DSO up to 73 days; top 6 customers disputing invoices over discount eligibility",
+    "context": {
+      "product": "protein bar",
+      "segment": "enterprise clients",
+      "channel": "Marketplace",
+      "region": "Delhi-NCR",
+      "timeframe": "Q3 FY26",
+      "scenario": "protein bar for enterprise clients via Marketplace in Delhi-NCR (Q3 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "working_capital",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Spillage rate rose to 12% at DC-HYD after changeover; capper jams every 6 minutes",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "students",
+      "channel": "Retail stores",
+      "region": "Delhi-NCR",
+      "timeframe": "Q3 FY25",
+      "scenario": "smartphone model X for students via Retail stores in Delhi-NCR (Q3 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "operations",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 3.% benchmark on YouTube",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "young families",
+      "channel": "App",
+      "region": "Tier-1 cities",
+      "timeframe": "Q4 FY25",
+      "scenario": "yogurt cup 100g for young families via App in Tier-1 cities (Q4 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "promotion",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Our shelf price 19% higher than Brand C in Tier-1 cities due to freight surcharge",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "seniors",
+      "channel": "D2C website",
+      "region": "coastal states",
+      "timeframe": "Q1 FY24",
+      "scenario": "credit card Platinum for seniors via D2C website in coastal states (Q1 FY24)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "price",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Falling revenues",
+    "specific_reason": "DSO up to 68 days; top 6 customers disputing invoices over short shipments",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "SMBs",
+      "channel": "Call center",
+      "region": "South zone",
+      "timeframe": "Q4 FY24",
+      "scenario": "monthly OTT plan for SMBs via Call center in South zone (Q4 FY24)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "working_capital",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Falling revenues",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 5% of sessions",
+    "context": {
+      "product": "protein bar",
+      "segment": "students",
+      "channel": "D2C website",
+      "region": "North zone",
+      "timeframe": "Q1 FY25",
+      "scenario": "protein bar for students via D2C website in North zone (Q1 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "tech",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 4.% benchmark on Search",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "SMBs",
+      "channel": "Modern Trade",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q1 FY25",
+      "scenario": "two-wheeler model Z for SMBs via Modern Trade in Tier-2/3 towns (Q1 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "promotion",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Manual refund approvals backlog 224 tickets; average TAT 10 days",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "urban professionals",
+      "channel": "App",
+      "region": "South zone",
+      "timeframe": "Q3 FY24",
+      "scenario": "monthly OTT plan for urban professionals via App in South zone (Q3 FY24)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "refunds",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "DSO up to 77 days; top 6 customers disputing invoices over discount eligibility",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "urban professionals",
+      "channel": "General Trade",
+      "region": "Delhi-NCR",
+      "timeframe": "Q1 FY26",
+      "scenario": "two-wheeler model Z for urban professionals via General Trade in Delhi-NCR (Q1 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "working_capital",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Spillage rate rose to 5% at DC-HYD after changeover; capper jams every 5 minutes",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "SMBs",
+      "channel": "Call center",
+      "region": "South zone",
+      "timeframe": "Q4 FY24",
+      "scenario": "sparkling drink 500ml for SMBs via Call center in South zone (Q4 FY24)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "operations",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Our shelf price 17% higher than Brand C in West zone due to freight surcharge",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "SMBs",
+      "channel": "Modern Trade",
+      "region": "coastal states",
+      "timeframe": "Q4 FY24",
+      "scenario": "frozen pizza for SMBs via Modern Trade in coastal states (Q4 FY24)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "price",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 33% among delivery-only customers",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "students",
+      "channel": "Marketplace",
+      "region": "Hyderabad",
+      "timeframe": "Q1 FY26",
+      "scenario": "ready-to-eat meal for students via Marketplace in Hyderabad (Q1 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "product",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Checkout crashes on iOS Safari 17.x after address autofill; crash rate 5% of sessions",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "students",
+      "channel": "Call center",
+      "region": "Hyderabad",
+      "timeframe": "Q2 FY26",
+      "scenario": "sparkling drink 500ml for students via Call center in Hyderabad (Q2 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "tech",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Tier-1 cities and callbacks exceed 24h",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "urban professionals",
+      "channel": "Retail stores",
+      "region": "Tier-1 cities",
+      "timeframe": "Q3 FY24",
+      "scenario": "premium shampoo 200ml for urban professionals via Retail stores in Tier-1 cities (Q3 FY24)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "sales",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Falling revenues",
+    "specific_reason": "Distributor coverage only 32% of target stores in Hyderabad; weak end-cap presence",
+    "context": {
+      "product": "savings account",
+      "segment": "students",
+      "channel": "Field sales",
+      "region": "Mumbai MMR",
+      "timeframe": "Q4 FY25",
+      "scenario": "savings account for students via Field sales in Mumbai MMR (Q4 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "place",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Distributor coverage only 37% of target stores in East zone; weak end-cap presence",
+    "context": {
+      "product": "savings account",
+      "segment": "delivery-only customers",
+      "channel": "Modern Trade",
+      "region": "Hyderabad",
+      "timeframe": "Q3 FY25",
+      "scenario": "savings account for delivery-only customers via Modern Trade in Hyderabad (Q3 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "place",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "DSO up to 76 days; top 8 customers disputing invoices over quality dispute",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "seniors",
+      "channel": "Call center",
+      "region": "North zone",
+      "timeframe": "Q4 FY26",
+      "scenario": "two-wheeler model Z for seniors via Call center in North zone (Q4 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "working_capital",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Our shelf price 8% higher than Brand A in East zone due to freight surcharge",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "seniors",
+      "channel": "D2C website",
+      "region": "Mumbai MMR",
+      "timeframe": "Q3 FY25",
+      "scenario": "ready-to-eat meal for seniors via D2C website in Mumbai MMR (Q3 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "price",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Hub saturation triggers post-cutoff dispatch; 24% orders delivered next-day instead of same-day",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "seniors",
+      "channel": "Field sales",
+      "region": "North zone",
+      "timeframe": "Q4 FY25",
+      "scenario": "credit card Platinum for seniors via Field sales in North zone (Q4 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "distribution",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 31% among enterprise clients",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "seniors",
+      "channel": "App",
+      "region": "Hyderabad",
+      "timeframe": "Q1 FY24",
+      "scenario": "yogurt cup 100g for seniors via App in Hyderabad (Q1 FY24)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "product",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "DSO up to 88 days; top 10 customers disputing invoices over short shipments",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "delivery-only customers",
+      "channel": "D2C website",
+      "region": "Tier-1 cities",
+      "timeframe": "Q2 FY26",
+      "scenario": "frozen pizza for delivery-only customers via D2C website in Tier-1 cities (Q2 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "working_capital",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Falling revenues",
+    "specific_reason": "Promo creatives not localized; CTR 1.% vs 4.% benchmark on Search",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "delivery-only customers",
+      "channel": "Call center",
+      "region": "East zone",
+      "timeframe": "Q4 FY26",
+      "scenario": "smartphone model X for delivery-only customers via Call center in East zone (Q4 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "promotion",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in East zone and callbacks exceed 24h",
+    "context": {
+      "product": "savings account",
+      "segment": "seniors",
+      "channel": "General Trade",
+      "region": "Bengaluru",
+      "timeframe": "Q2 FY26",
+      "scenario": "savings account for seniors via General Trade in Bengaluru (Q2 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "sales",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "DSO up to 56 days; top 10 customers disputing invoices over billing mismatch",
+    "context": {
+      "product": "protein bar",
+      "segment": "students",
+      "channel": "Marketplace",
+      "region": "Tier-2/3 towns",
+      "timeframe": "Q1 FY26",
+      "scenario": "protein bar for students via Marketplace in Tier-2/3 towns (Q1 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "working_capital",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Falling revenues",
+    "specific_reason": "Return flow needs OTP twice; drop-off 39% at step-2 on App",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "delivery-only customers",
+      "channel": "App",
+      "region": "Delhi-NCR",
+      "timeframe": "Q2 FY26",
+      "scenario": "credit card Platinum for delivery-only customers via App in Delhi-NCR (Q2 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "returns",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Delhi-NCR and callbacks exceed 24h",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "young families",
+      "channel": "General Trade",
+      "region": "Delhi-NCR",
+      "timeframe": "Q2 FY26",
+      "scenario": "ready-to-eat meal for young families via General Trade in Delhi-NCR (Q2 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "sales",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Our shelf price 10% higher than Brand B in East zone due to freight surcharge",
+    "context": {
+      "product": "protein bar",
+      "segment": "students",
+      "channel": "General Trade",
+      "region": "Mumbai MMR",
+      "timeframe": "Q3 FY25",
+      "scenario": "protein bar for students via General Trade in Mumbai MMR (Q3 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "price",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Return flow needs OTP twice; drop-off 41% at step-2 on App",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "young families",
+      "channel": "D2C website",
+      "region": "South zone",
+      "timeframe": "Q4 FY24",
+      "scenario": "ready-to-eat meal for young families via D2C website in South zone (Q4 FY24)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "returns",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Return flow needs OTP twice; drop-off 39% at step-2 on App",
+    "context": {
+      "product": "savings account",
+      "segment": "seniors",
+      "channel": "D2C website",
+      "region": "Bengaluru",
+      "timeframe": "Q1 FY24",
+      "scenario": "savings account for seniors via D2C website in Bengaluru (Q1 FY24)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "returns",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "DSO up to 65 days; top 4 customers disputing invoices over billing mismatch",
+    "context": {
+      "product": "frozen pizza",
+      "segment": "seniors",
+      "channel": "Field sales",
+      "region": "Bengaluru",
+      "timeframe": "Q1 FY24",
+      "scenario": "frozen pizza for seniors via Field sales in Bengaluru (Q1 FY24)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "working_capital",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in Tier-1 cities and callbacks exceed 24h",
+    "context": {
+      "product": "savings account",
+      "segment": "young families",
+      "channel": "D2C website",
+      "region": "North zone",
+      "timeframe": "Q4 FY26",
+      "scenario": "savings account for young families via D2C website in North zone (Q4 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "sales",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Optimize costs",
+    "specific_reason": "Our shelf price 12% higher than Brand C in Mumbai MMR due to freight surcharge",
+    "context": {
+      "product": "premium shampoo 200ml",
+      "segment": "students",
+      "channel": "D2C website",
+      "region": "North zone",
+      "timeframe": "Q3 FY26",
+      "scenario": "premium shampoo 200ml for students via D2C website in North zone (Q3 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "price",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Falling revenues",
+    "specific_reason": "Spillage rate rose to 12% at Plant-1 after changeover; capper jams every 7 minutes",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "young families",
+      "channel": "App",
+      "region": "North zone",
+      "timeframe": "Q3 FY26",
+      "scenario": "credit card Platinum for young families via App in North zone (Q3 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "operations",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Hub saturation triggers post-cutoff dispatch; 11% orders delivered next-day instead of same-day",
+    "context": {
+      "product": "yogurt cup 100g",
+      "segment": "SMBs",
+      "channel": "D2C website",
+      "region": "North zone",
+      "timeframe": "Q3 FY26",
+      "scenario": "yogurt cup 100g for SMBs via D2C website in North zone (Q3 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "distribution",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Falling revenues",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 23% among SMBs",
+    "context": {
+      "product": "sparkling drink 500ml",
+      "segment": "enterprise clients",
+      "channel": "App",
+      "region": "Hyderabad",
+      "timeframe": "Q2 FY26",
+      "scenario": "sparkling drink 500ml for enterprise clients via App in Hyderabad (Q2 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "product",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Falling revenues",
+    "specific_reason": "Hub saturation triggers post-cutoff dispatch; 17% orders delivered next-day instead of same-day",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "enterprise clients",
+      "channel": "App",
+      "region": "Hyderabad",
+      "timeframe": "Q3 FY25",
+      "scenario": "two-wheeler model Z for enterprise clients via App in Hyderabad (Q3 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "distribution",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Hub saturation triggers post-cutoff dispatch; 23% orders delivered next-day instead of same-day",
+    "context": {
+      "product": "credit card Platinum",
+      "segment": "seniors",
+      "channel": "General Trade",
+      "region": "Tier-1 cities",
+      "timeframe": "Q2 FY25",
+      "scenario": "credit card Platinum for seniors via General Trade in Tier-1 cities (Q2 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "distribution",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Improve on-time delivery",
+    "specific_reason": "Sales conversion low because reps don’t speak local language in East zone and callbacks exceed 24h",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "students",
+      "channel": "D2C website",
+      "region": "East zone",
+      "timeframe": "Q3 FY26",
+      "scenario": "smartphone model X for students via D2C website in East zone (Q3 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "sales",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "DSO up to 52 days; top 7 customers disputing invoices over billing mismatch",
+    "context": {
+      "product": "savings account",
+      "segment": "SMBs",
+      "channel": "General Trade",
+      "region": "East zone",
+      "timeframe": "Q2 FY25",
+      "scenario": "savings account for SMBs via General Trade in East zone (Q2 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "working_capital",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Profitability decline",
+    "specific_reason": "Distributor coverage only 40% of target stores in East zone; weak end-cap presence",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "urban professionals",
+      "channel": "App",
+      "region": "coastal states",
+      "timeframe": "Q4 FY24",
+      "scenario": "ready-to-eat meal for urban professionals via App in coastal states (Q4 FY24)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "place",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Manual refund approvals backlog 357 tickets; average TAT 14 days",
+    "context": {
+      "product": "smartphone model X",
+      "segment": "delivery-only customers",
+      "channel": "D2C website",
+      "region": "Delhi-NCR",
+      "timeframe": "Q4 FY25",
+      "scenario": "smartphone model X for delivery-only customers via D2C website in Delhi-NCR (Q4 FY25)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "refunds",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Falling revenues",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 21% among urban professionals",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "SMBs",
+      "channel": "Retail stores",
+      "region": "South zone",
+      "timeframe": "Q2 FY26",
+      "scenario": "monthly OTT plan for SMBs via Retail stores in South zone (Q2 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "product",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Taste deteriorated after supplier switch; negative reviews up 23% among young families",
+    "context": {
+      "product": "two-wheeler model Z",
+      "segment": "SMBs",
+      "channel": "Retail stores",
+      "region": "West zone",
+      "timeframe": "Q1 FY24",
+      "scenario": "two-wheeler model Z for SMBs via Retail stores in West zone (Q1 FY24)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "product",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Spillage rate rose to 12% at Plant-2 after changeover; capper jams every 5 minutes",
+    "context": {
+      "product": "monthly OTT plan",
+      "segment": "students",
+      "channel": "Modern Trade",
+      "region": "coastal states",
+      "timeframe": "Q1 FY26",
+      "scenario": "monthly OTT plan for students via Modern Trade in coastal states (Q1 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "operations",
+    "_original_reason": ""
+  },
+  {
+    "broad_problem": "Reduce churn",
+    "specific_reason": "Return flow needs OTP twice; drop-off 51% at step-2 on App",
+    "context": {
+      "product": "ready-to-eat meal",
+      "segment": "seniors",
+      "channel": "Retail stores",
+      "region": "Mumbai MMR",
+      "timeframe": "Q3 FY26",
+      "scenario": "ready-to-eat meal for seniors via Retail stores in Mumbai MMR (Q3 FY26)"
+    },
+    "lens": "General",
+    "industry": "General",
+    "group": "returns",
+    "_original_reason": ""
+  }
+]

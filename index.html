@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Top-Down Issue Tree — Broad Problem + Specific Reason (with Context)</title>
+<style>
+  :root { --bg:#f6f7fb; --card:#fff; --line:#e5e7eb; --brand:#0070f3; --muted:#6b7280; --ink:#0f172a; --bad:#ef4444; --ok:#059669;}
+  * { box-sizing: border-box; }
+  body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin:0; background:var(--bg); color:var(--ink); }
+  header { background:var(--card); border-bottom:1px solid var(--line); padding:12px 18px; position:sticky; top:0; z-index:2; }
+  h1 { margin:0; font-size:18px; }
+  .wrap { padding:18px; max-width:1200px; margin:0 auto; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .muted { color:var(--muted); font-size:13px; }
+  button { padding:8px 12px; border-radius:8px; border:1px solid #9ca3af; background:#fff; cursor:pointer; }
+  button.primary { background:var(--brand); color:#fff; border:none; }
+  input, textarea { padding:6px 10px; border:1px solid #cbd5e1; border-radius:8px; background:#fff; }
+  textarea { width:100%; min-height:72px; resize:vertical; }
+
+  .grid { display:grid; grid-template-columns:420px 1fr; gap:16px; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px; }
+
+  .score { font-weight:700; }
+  .badge { font-size:11px; padding:2px 6px; border-radius:999px; background:#e5e7eb; color:#111827; }
+  .badge.sr { background:#dcfce7; color:#065f46; border:1px solid #34d399; }
+  .tree { padding:6px 4px; }
+  .node { border:2px dashed #cfd3e1; border-radius:10px; padding:10px; background:#fff; }
+  .nodeHead { display:flex; align-items:center; gap:8px; margin-bottom:6px; }
+  .nodeHead input { flex:1; border:none; font-size:15px; padding:4px 6px; border-radius:6px; background:#f9fafb; }
+  .btn { border:1px solid #d1d5db; background:#fff; padding:4px 8px; border-radius:6px; cursor:pointer; }
+  .btn.danger { border-color:#ef4444; color:#b91c1c; }
+  .children { margin-left:18px; border-left:2px solid #e5e7eb; padding-left:10px; display:grid; gap:10px; }
+  .collapse { background:#fff; border:1px solid #d1d5db; border-radius:6px; padding:2px 8px; font-size:12px; cursor:pointer; }
+  .hidden { display:none; }
+  .note { font-size:12px; background:#fff; border:1px dashed #cbd5e1; border-radius:8px; padding:8px; }
+  .ctx { font-size:13px; border:1px solid #e5e7eb; border-radius:8px; padding:10px; background:#fcfcff; }
+  .kv { display:grid; grid-template-columns:120px 1fr; gap:6px 8px; margin-top:6px; }
+  .kv b { color:#334155; }
+</style>
+</head>
+<body>
+<header><h1>Top-Down Issue Tree — Broad Problem + Specific Reason (with Context)</h1></header>
+
+<div class="wrap">
+  <div class="grid">
+    <!-- LEFT: Targets + Context + Data -->
+    <div class="panel">
+      <div class="row" style="justify-content:space-between;">
+        <strong>Targets</strong>
+        <span class="badge" id="sourceTag">Manual</span>
+      </div>
+      <label class="muted">Broad Problem</label>
+      <textarea id="broadInput" placeholder="e.g., Falling revenues"></textarea>
+      <label class="muted" style="margin-top:6px;display:block;">Specific Reason</label>
+      <textarea id="reasonInput" placeholder="e.g., Salesmen don’t speak local language in Tier-2/3 towns; callbacks &gt; 24h"></textarea>
+
+      <div class="row" style="gap:6px; margin-top:8px;">
+        <button id="setTargets" class="primary">Set Targets</button>
+        <button id="insertBroad">Insert Broad as Tree Root (optional)</button>
+        <button id="clearTree">Clear Tree</button>
+      </div>
+
+      <hr style="border:none;border-top:1px solid var(--line);margin:12px 0;">
+
+      <div class="row" style="justify-content:space-between;">
+        <strong>Random Pair with Context</strong>
+        <span class="muted" id="pairStatus">Not loaded</span>
+      </div>
+      <div class="row" style="gap:6px; margin-top:6px;">
+        <button id="randomPair">Pick Random Pair</button>
+        <input type="file" id="uploadJson" accept="application/json" />
+      </div>
+      <p class="note" style="margin-top:8px;">
+        The app looks for <code>topdown_cases_enriched.json</code> first, then <code>topdown_cases.json</code>.  
+        You can also upload a JSON with records like:<br>
+        <code>{"broad_problem":"...", "specific_reason":"...", "context": {"product":"...","segment":"...","channel":"...","region":"...","timeframe":"..."}}</code>
+      </p>
+
+      <div id="contextCard" class="ctx hidden">
+        <div class="row" style="justify-content:space-between; margin-bottom:4px;">
+          <strong>Case Context</strong>
+          <button id="toggleContext" class="collapse">Hide</button>
+        </div>
+        <div id="contextScenario" class="muted"></div>
+        <div class="kv" style="margin-top:6px;">
+          <b>Product</b><span id="ctxProduct">–</span>
+          <b>Segment</b><span id="ctxSegment">–</span>
+          <b>Channel</b><span id="ctxChannel">–</span>
+          <b>Region</b><span id="ctxRegion">–</span>
+          <b>Timeframe</b><span id="ctxTime">–</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Tree + Score -->
+    <div>
+      <div class="panel">
+        <div class="row" style="justify-content:space-between; margin-bottom:8px;">
+          <strong>Your Issue Tree</strong>
+          <div class="row">
+            <button id="newRoot" class="btn">New Root Node</button>
+            <button id="toggleAll" class="collapse">Collapse All</button>
+            <button id="check">Check Structure</button>
+          </div>
+        </div>
+        <div id="targetsEcho" class="muted" style="margin-bottom:8px;">(Set both targets to enable alignment scoring)</div>
+        <div id="tree" class="tree"></div>
+      </div>
+
+      <div class="panel" style="margin-top:12px;">
+        <div class="score" id="score">Score: –</div>
+        <div id="feedback" class="muted"></div>
+        <div class="row" style="margin-top:8px;">
+          <button id="exportTree">Export Tree + Targets + Context</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  // -------- State --------
+  let nodes = {};              // id -> {id,name,children:[],collapsed,locked,isSR}
+  let rootId = null;           // set when a root is created (either broad or manual)
+  let idCounter = 0;
+
+  let PAIRS = [];              // [{broad_problem, specific_reason, context?, lens?, industry?}]
+  let sourceLabel = "Manual";
+  let broadTarget = "";        // user-set broad problem
+  let reasonTarget = "";       // user-set specific reason
+  let currentContext = null;   // {product,segment,channel,region,timeframe,scenario}
+
+  // -------- DOM --------
+  const treeEl = document.getElementById('tree');
+  const broadInput = document.getElementById('broadInput');
+  const reasonInput = document.getElementById('reasonInput');
+  const sourceTag = document.getElementById('sourceTag');
+  const pairStatus = document.getElementById('pairStatus');
+  const targetsEcho = document.getElementById('targetsEcho');
+  const scoreEl = document.getElementById('score');
+  const feedbackEl = document.getElementById('feedback');
+  const uploadJson = document.getElementById('uploadJson');
+  const ctxCard = document.getElementById('contextCard');
+  const ctxScenario = document.getElementById('contextScenario');
+  const ctxProduct = document.getElementById('ctxProduct');
+  const ctxSegment = document.getElementById('ctxSegment');
+  const ctxChannel = document.getElementById('ctxChannel');
+  const ctxRegion = document.getElementById('ctxRegion');
+  const ctxTime = document.getElementById('ctxTime');
+
+  // -------- Utils --------
+  const norm = s => (s||"").toLowerCase().trim();
+  function uid(p="n"){ idCounter++; return p + idCounter + "_" + Math.random().toString(36).slice(2,6); }
+  function jaccard(a,b){
+    const A=new Set(norm(a).split(/\W+/).filter(Boolean));
+    const B=new Set(norm(b).split(/\W+/).filter(Boolean));
+    if (!A.size || !B.size) return 0;
+    const inter=[...A].filter(x=>B.has(x)).length;
+    return inter/Math.max(1,new Set([...A,...B]).size);
+  }
+  const includesFuzzy = (a,b) => norm(a).includes(norm(b)) || norm(b).includes(norm(a));
+
+  function showContext(ctx){
+    currentContext = ctx || null;
+    if (!ctx){
+      ctxCard.classList.add('hidden');
+      ctxScenario.textContent = "";
+      ctxProduct.textContent = ctxSegment.textContent = ctxChannel.textContent = ctxRegion.textContent = ctxTime.textContent = "–";
+      return;
+    }
+    ctxCard.classList.remove('hidden');
+    ctxScenario.textContent = ctx.scenario || "";
+    ctxProduct.textContent = ctx.product || "–";
+    ctxSegment.textContent = ctx.segment || "–";
+    ctxChannel.textContent = ctx.channel || "–";
+    ctxRegion.textContent = ctx.region || "–";
+    ctxTime.textContent = ctx.timeframe || "–";
+  }
+  document.getElementById('toggleContext').addEventListener('click', (e)=>{
+    const hide = e.target.textContent.toLowerCase().includes('hide');
+    if (hide){ ctxCard.querySelector('.kv').classList.add('hidden'); ctxScenario.classList.add('hidden'); e.target.textContent = "Show"; }
+    else { ctxCard.querySelector('.kv').classList.remove('hidden'); ctxScenario.classList.remove('hidden'); e.target.textContent = "Hide"; }
+  });
+
+  // -------- Optional: load pairs (enriched first, then basic) --------
+  async function tryLoad(path){
+    try{ const res = await fetch(path, {cache:'no-store'}); if (res.ok){ return await res.json(); } } catch(e){}
+    return null;
+  }
+  async function loadPairs(){
+    let data = await tryLoad('topdown_cases_enriched.json');
+    if (!data) data = await tryLoad('topdown_cases.json');
+    if (Array.isArray(data) && data.length){
+      PAIRS = data.filter(x => x && (x.broad_problem || x.specific_reason));
+      sourceLabel = data===null ? "Manual" : (data===PAIRS ? "Uploaded" : "Local file");
+      sourceTag.textContent = "Pairs loaded";
+      pairStatus.textContent = `Loaded ${PAIRS.length} pairs`;
+    } else {
+      PAIRS = [];
+      sourceTag.textContent = "Manual";
+      pairStatus.textContent = "No pairs found (upload optional)";
+    }
+  }
+
+  uploadJson.addEventListener('change', (e)=>{
+    const f = e.target.files?.[0]; if(!f) return;
+    const reader = new FileReader();
+    reader.onload = ()=>{
+      try{
+        const data = JSON.parse(reader.result);
+        const arr = (Array.isArray(data)? data : []).filter(x=>x && (x.broad_problem || x.specific_reason));
+        if(!arr.length){ alert("JSON parsed but has no records with broad_problem/specific_reason."); return; }
+        PAIRS = arr; sourceTag.textContent = "Pairs: " + f.name; pairStatus.textContent = `Loaded ${PAIRS.length} pairs`;
+      }catch(err){ alert("Invalid JSON file."); }
+    };
+    reader.readAsText(f, 'utf-8');
+  });
+
+  // -------- Targets --------
+  function setTargets(broad, reason){
+    broadTarget = (broad||"").trim();
+    reasonTarget = (reason||"").trim();
+    const left = broadTarget || "(no broad)"; const right = reasonTarget || "(no specific reason)";
+    targetsEcho.textContent = left + "  →  " + right;
+    scoreEl.textContent = "Score: –"; feedbackEl.textContent = "";
+  }
+  document.getElementById('setTargets').addEventListener('click', ()=>{
+    setTargets(broadInput.value, reasonInput.value);
+  });
+
+  document.getElementById('insertBroad').addEventListener('click', ()=>{
+    if (!broadInput.value.trim()){ alert("Enter a Broad Problem first."); return; }
+    createRoot(broadInput.value.trim());
+  });
+
+  document.getElementById('randomPair').addEventListener('click', ()=>{
+    if (!PAIRS.length){ alert("No pairs loaded. Add topdown_cases_enriched.json or upload a JSON."); return; }
+    const p = PAIRS[Math.floor(Math.random()*PAIRS.length)];
+    broadInput.value = p.broad_problem || "";
+    reasonInput.value = p.specific_reason || "";
+    setTargets(broadInput.value, reasonInput.value);
+    showContext(p.context || null);
+  });
+
+  document.getElementById('clearTree').addEventListener('click', ()=>{
+    nodes = {}; rootId = null; renderTree();
+    scoreEl.textContent="Score: –"; feedbackEl.textContent=""; showContext(null);
+  });
+
+  // -------- Tree API --------
+  function createRoot(name){
+    nodes = {};
+    const id = uid("root");
+    nodes[id] = { id, name, children:[], collapsed:false, locked:true, isSR:false };
+    rootId = id; renderTree();
+  }
+  function newRoot(){
+    nodes = {};
+    const id = uid("n");
+    nodes[id] = { id, name:"Start here…", children:[], collapsed:false, locked:false, isSR:false };
+    rootId = id; renderTree();
+  }
+  document.getElementById('newRoot').addEventListener('click', newRoot);
+
+  function addChild(parentId, name="Because…"){
+    const n = nodes[parentId];
+    if (n?.isSR){ alert("This node is marked as the Specific Reason. Unmark it before adding children."); return; }
+    const id = uid("n");
+    nodes[id] = { id, name, children:[], collapsed:false, locked:false, isSR:false };
+    n.children.push(id); renderTree();
+  }
+  function delNode(nodeId){
+    const n = nodes[nodeId];
+    if (!n || n.locked) return;
+    const toDel = [];
+    (function dfs(id){ toDel.push(id); (nodes[id].children||[]).forEach(dfs); })(nodeId);
+    Object.values(nodes).forEach(m => { if (m.children) m.children = m.children.filter(c => !toDel.includes(c)); });
+    toDel.forEach(id => delete nodes[id]);
+    renderTree();
+  }
+  function toggleSR(nodeId){
+    const n = nodes[nodeId];
+    if (!n) return;
+    if (n.locked){ alert("The theme/root cannot be marked as Specific Reason."); return; }
+    if (!n.isSR){
+      if ((n.children||[]).length){ alert("Specific Reason must be a LEAF. Delete/move children first."); return; }
+      // only one SR at a time
+      Object.values(nodes).forEach(x => x.isSR = false);
+      n.isSR = true;
+    } else {
+      n.isSR = false;
+    }
+    renderTree();
+  }
+
+  // -------- Render --------
+  function nodeElement(node){
+    const el = document.createElement('div'); el.className = 'node'; el.dataset.node = node.id;
+
+    const head = document.createElement('div'); head.className = 'nodeHead';
+    const input = document.createElement('input'); input.value = node.name;
+    input.placeholder = node.locked ? "Theme (locked)" : "Because…";
+    input.readOnly = !!node.locked;
+    input.oninput = ()=>{ node.name = input.value; };
+
+    const badge = document.createElement('span'); badge.className = 'badge ' + (node.isSR ? 'sr' : ''); 
+    badge.textContent = node.locked ? "THEME" : (node.isSR ? "SPECIFIC REASON" : "REASON");
+
+    const collapseBtn = document.createElement('button'); collapseBtn.className='collapse'; collapseBtn.textContent = node.collapsed ? "Expand" : "Collapse";
+    collapseBtn.onclick = ()=>{ node.collapsed = !node.collapsed; renderTree(); };
+
+    const addBtn = document.createElement('button'); addBtn.className='btn'; addBtn.textContent = "+ Child";
+    addBtn.onclick = ()=> addChild(node.id);
+
+    const markBtn = document.createElement('button'); markBtn.className='btn'; markBtn.textContent = node.isSR ? "Unmark Specific Reason" : "Mark Specific Reason";
+    markBtn.disabled = !!node.locked;
+    markBtn.onclick = ()=> toggleSR(node.id);
+
+    const delBtn = document.createElement('button'); delBtn.className='btn danger'; delBtn.textContent = "🗑";
+    delBtn.title = "Delete node"; delBtn.disabled = !!node.locked;
+    delBtn.onclick = ()=> delNode(node.id);
+
+    head.appendChild(input); head.appendChild(badge); head.appendChild(collapseBtn); head.appendChild(addBtn); head.appendChild(markBtn); head.appendChild(delBtn);
+    el.appendChild(head);
+
+    const kidsWrap = document.createElement('div'); kidsWrap.className = 'children';
+    if (node.collapsed) kidsWrap.classList.add('hidden');
+    (node.children||[]).forEach(cid => kidsWrap.appendChild(nodeElement(nodes[cid])));
+    el.appendChild(kidsWrap);
+    return el;
+  }
+
+  function renderTree(){
+    treeEl.innerHTML = '';
+    if (rootId) treeEl.appendChild(nodeElement(nodes[rootId]));
+    else {
+      const tip = document.createElement('div');
+      tip.className = 'muted';
+      tip.style.padding = '8px';
+      tip.innerHTML = "No root set. Click <b>New Root Node</b> to start anywhere, or enter a Broad Problem and click <b>Insert Broad as Tree Root</b>.";
+      treeEl.appendChild(tip);
+    }
+  }
+
+  // -------- Scoring (10 pts) --------
+  // (1) Depth & Branching (0–4)
+  // (2) Exclusivity (0–3) — sibling semantic overlap
+  // (3) Label Clarity (0–2) — avoid vague/blank
+  // (4) Target Alignment (0–1) — a single SR leaf exists and matches the typed Specific Reason (fuzzy)
+  const VAGUE = ["misc","others","other","general","etc","various","mixed","random","uncategorized","stuff","things","and more","etc.","and so on"];
+
+  function treeDepth(id){ const n = nodes[id]; if(!n || !n.children.length) return 1; return 1 + Math.max(...n.children.map(treeDepth)); }
+  function collectSiblingSets(){
+    const sets = [];
+    (function dfs(id){
+      const kids = (nodes[id]?.children)||[];
+      if (kids.length) sets.push(kids);
+      kids.forEach(dfs);
+    })(rootId);
+    return sets;
+  }
+  function leavesOf(id){ const n = nodes[id]; if(!n) return []; if(!n.children.length) return [id]; return n.children.flatMap(leavesOf); }
+
+  function structureScore(){
+    if (!rootId) return {score:0, depth:0, branches:0};
+    const depth = treeDepth(rootId);
+    const branches = (nodes[rootId].children||[]).length;
+    let s = 0;
+    if (depth>=2) s=1;
+    if (depth>=3) s=2;
+    if (depth>=4) s=3;
+    if (branches>=2) s = Math.min(4, s+1);
+    return {score:s, depth, branches};
+  }
+  function exclusivityScore(){
+    if (!rootId) return {score:0, fuzzyPairs:0};
+    const sets = collectSiblingSets();
+    let fuzzyPairs = 0;
+    sets.forEach(ids=>{
+      for(let i=0;i<ids.length;i++){
+        for(let j=i+1;j<ids.length;j++){
+          if (jaccard(nodes[ids[i]].name, nodes[ids[j]].name) >= 0.5) fuzzyPairs++;
+        }
+      }
+    });
+    let s = 3;
+    if (fuzzyPairs === 1) s = 2;
+    if (fuzzyPairs >= 2) s = 1;
+    if (sets.length===0) s = 0;
+    return {score:s, fuzzyPairs};
+  }
+  function labelClarityScore(){
+    if (!rootId) return {score:0, bad:["(no root)"]};
+    const all = [];
+    (function dfs(id){ all.push(nodes[id]); (nodes[id].children||[]).forEach(dfs); })(rootId);
+    const bad = [];
+    all.forEach(n=>{
+      const name = norm(n.name);
+      if (!name || name.length<3 || VAGUE.includes(name)) bad.push(n.name||"(blank)");
+    });
+    let s = 2; if (bad.length===1) s=1; if (bad.length>=2) s=0;
+    return {score:s, bad};
+  }
+  function targetAlignmentScore(){
+    if (!rootId || !reasonTarget.trim()) return {score:0, info:"Set Specific Reason"};
+    const leaves = leavesOf(rootId);
+    const marked = leaves.filter(id => nodes[id].isSR);
+    if (!marked.length) return {score:0, info:"No leaf marked as Specific Reason"};
+    if (marked.length>1) return {score:0, info:"Only one leaf should be marked as Specific Reason"};
+    const txt = nodes[marked[0]].name || "";
+    const sim = jaccard(txt, reasonTarget);
+    const ok = sim >= 0.5 || includesFuzzy(txt, reasonTarget);
+    return {score: ok ? 1 : 0, sim: Math.round(sim*100), txt, ok};
+  }
+
+  function check(){
+    const a = structureScore();   // /4
+    const b = exclusivityScore(); // /3
+    const c = labelClarityScore();// /2
+    const d = targetAlignmentScore(); // /1
+    let total = a.score + b.score + c.score + d.score; if (total<0) total=0; if (total>10) total=10;
+    scoreEl.textContent = `Score: ${total}/10`;
+
+    const tips = [];
+    if (a.depth<3) tips.push("Build deeper ‘why’ chains (aim ≥3 levels).");
+    if (a.branches<2) tips.push("Add a second top-level branch to show alternative paths.");
+    if (b.fuzzyPairs) tips.push("Rename/merge overlapping sibling labels (too similar).");
+    if (c.bad.length) tips.push(`Fix vague/blank labels: ${c.bad.slice(0,4).join(", ")}${c.bad.length>4?"…":""}.`);
+    if (d.score===0){
+      if (d.info) tips.push(d.info);
+      else tips.push("Match the leaf text more closely to your Specific Reason (or adjust wording).");
+    }
+
+    feedbackEl.innerHTML =
+      `Depth: ${a.depth} | Top-level branches: ${a.branches}<br>`+
+      `Depth & Branching: ${a.score}/4<br>`+
+      `Exclusivity: ${b.score}/3${b.fuzzyPairs? " — Similar sibling labels found": ""}<br>`+
+      `Label clarity: ${c.score}/2${c.bad.length? " — Fix: "+c.bad.join(", "): ""}<br>`+
+      `Target alignment: ${d.score}/1${d.sim!==undefined? " — Similarity: "+d.sim+"%": ""}`+
+      `<br><br><b>How to improve:</b><br>• ${tips.slice(0,5).join("<br>• ")}`;
+  }
+
+  // -------- Toolbar controls --------
+  document.getElementById('check').addEventListener('click', check);
+  document.getElementById('toggleAll').addEventListener('click', (e)=>{
+    const collapse = e.target.textContent.toLowerCase().includes('collapse');
+    Object.values(nodes).forEach(n => n.collapsed = collapse);
+    e.target.textContent = collapse ? "Expand All" : "Collapse All";
+    renderTree();
+  });
+
+  document.getElementById('exportTree').addEventListener('click', ()=>{
+    const obj = {
+      createdAt: new Date().toISOString(),
+      targets: { broad_problem: broadTarget, specific_reason: reasonTarget },
+      context: currentContext || null,
+      tree: rootId ? serialize(rootId) : null,
+      scoringNote: "Score = Depth&Branching(4) + Exclusivity(3) + LabelClarity(2) + TargetAlignment(1)"
+    };
+    const blob = new Blob([JSON.stringify(obj,null,2)], {type:'application/json'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+    a.download = 'topdown_issue_tree_with_context.json'; a.click(); URL.revokeObjectURL(a.href);
+  });
+  function serialize(id){
+    const n = nodes[id];
+    return { id:n.id, name:n.name, locked:!!n.locked, isSpecificReason:!!n.isSR, children:(n.children||[]).map(serialize) };
+  }
+
+  // -------- Boot --------
+  async function boot(){ await loadPairs(); renderTree(); showContext(null); }
+  boot();
+});
+</script>
+</body>
+</html>
